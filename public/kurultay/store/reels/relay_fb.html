@@ -1,0 +1,13 @@
+<!doctype html><meta charset="utf-8"><title>relay</title>
+<script>
+// Meta Business Suite'e Reels videosu aktarır: ?f=a.mp4 → üst pencereye Blob olarak gönderir (geçici).
+(async () => {
+  const files = (new URLSearchParams(location.search).get('f') || '').split(',').filter(Boolean);
+  for (const name of files) {
+    try {
+      const blob = await (await fetch(name, { cache: 'no-store' })).blob();
+      parent.postMessage({ name, blob }, 'https://business.facebook.com');
+    } catch (e) { parent.postMessage({ name, error: String(e) }, 'https://business.facebook.com'); }
+  }
+})();
+</script>
