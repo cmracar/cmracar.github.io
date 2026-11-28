@@ -1,0 +1,14 @@
+<!doctype html><meta charset="utf-8"><title>relay</title>
+<script>
+// TikTok Studio'ya Reels videosu aktarır (geçici): pencere açıcıya Blob gönderir.
+(async () => {
+  const files = (new URLSearchParams(location.search).get('f') || '').split(',').filter(Boolean);
+  const T = window.opener || parent;
+  for (const name of files) {
+    try {
+      const blob = await (await fetch(name, { cache: 'no-store' })).blob();
+      T.postMessage({ name, blob }, 'https://www.tiktok.com');
+    } catch (e) { T.postMessage({ name, error: String(e) }, 'https://www.tiktok.com'); }
+  }
+})();
+</script>
