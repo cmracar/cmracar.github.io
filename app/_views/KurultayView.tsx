@@ -20,7 +20,7 @@ const FEATURE_ICONS = [<Swords key="0" size={22} />, <Route key="1" size={22} />
 const COPY = {
   tr: {
     back: '← Projeler',
-    name: 'Kurultay: Bozkır Savunması',
+    name: 'Kurultay: Bozkır Savaşı',
     platforms: 'App Store ve Google Play’de ücretsiz · iPhone, iPad ve Android',
     body: 'Kara Tuğ birliği bozkırı yakıyor. Boylar dağınık, otağlar yalnız. Küçük bir obanın beyi Gökbörü olarak obanı kur, gece akınlarına göğüs ger, boyları birleştir ve Kurultay’da Han seçil. Akın Yolu’nda atını sonsuz yolda sür. Türkçe, İngilizce, İspanyolca ve Rusça.',
     loop: 'Oyun döngüsü',
@@ -64,7 +64,7 @@ const COPY = {
   },
   en: {
     back: '← Projects',
-    name: 'Kurultay: Steppe Defense',
+    name: 'Kurultay: Steppe War',
     platforms: 'Free on the App Store and Google Play · iPhone, iPad and Android',
     body: 'The Black Banner is burning the steppe. The clans are scattered, the great tents alone. As Gökbörü, chief of a small camp, build your camp, hold back the night raids, unite the clans and be named Khan at the Kurultay. On the Raid Road, ride an endless trail. In Turkish, English, Spanish and Russian.',
     loop: 'Game loop',

@@ -7,11 +7,11 @@ import DownloadRedirect from './DownloadRedirect'
  * Mağaza adresleri ve canlılık `app/yelken/stores.ts`'ten okunur; Play üretime çıkınca orada `live: true` yeterli.
  */
 export const metadata = {
-  title: 'Kurultay: Bozkır Savunması · İndir',
+  title: 'Kurultay: Bozkır Savaşı · İndir',
   description: 'Kurultay’ı indir: App Store ve Google Play.',
   robots: { index: false },
   openGraph: {
-    title: 'Kurultay: Bozkır Savunması',
+    title: 'Kurultay: Bozkır Savaşı',
     description: 'Obanı kur, gece akınlarını karşıla, göç et ve bozkırda Han seçil. Ücretsiz.',
     url: 'https://www.cemreacar.com/kurultay/indir',
     images: ['/kurultay/screens/tr/01.jpg'],
