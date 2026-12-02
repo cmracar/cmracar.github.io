@@ -1,7 +1,7 @@
 {
   "android": {
-    "versionCode": 43,
-    "version": "0.2.27",
+    "versionCode": 45,
+    "version": "0.2.29",
     "minVersionCode": 35
   },
   "ios": {
