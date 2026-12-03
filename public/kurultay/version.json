@@ -39,6 +39,24 @@
   },
   "news": [
     {
+      "id": "ad-kurali-2026-12",
+      "start": "2026-12-03T00:00:00Z",
+      "end": "2027-01-15T00:00:00Z",
+      "popup": true,
+      "title": {
+        "tr": "Takma adlar artık boşluksuz",
+        "en": "Nicknames no longer contain spaces",
+        "es": "Los apodos ya no llevan espacios",
+        "ru": "В прозвищах больше нет пробелов"
+      },
+      "body": {
+        "tr": "Adlar sıralamada karışmasın diye takma adlar artık boşluksuz: boşluklar alt çizgi oldu (Kaan Börü → Kaan_Börü). Oyunun kendi adını taşıyan birkaç ad da değiştirildi.\n\nİstersen yeni bir ad seçebilirsin, bir ücretsiz hakkın var: Hesap penceresindeki Takma ad satırından değiştir.",
+        "en": "So names don't get mixed up on the boards, nicknames no longer contain spaces: spaces became underscores (Kaan Börü → Kaan_Börü). A few names that used the game's own name were changed too.\n\nIf you want a new name, you have one free change: pick it from the Nickname row in the Account window.",
+        "es": "Para que los nombres no se confundan en las clasificaciones, los apodos ya no llevan espacios: los espacios pasaron a ser guiones bajos (Kaan Börü → Kaan_Börü). También cambiamos unos pocos nombres que usaban el nombre del propio juego.\n\nSi quieres otro nombre, tienes un cambio gratis: elígelo en la fila Apodo de la ventana de cuenta.",
+        "ru": "Чтобы имена не путались в рейтингах, в прозвищах больше нет пробелов: пробелы стали нижним подчёркиванием (Kaan Börü → Kaan_Börü). Несколько имён с названием самой игры мы тоже сменили.\n\nЕсли хочешь другое имя, у тебя есть одна бесплатная смена: выбери его в строке «Прозвище» в окне аккаунта."
+      }
+    },
+    {
       "id": "reklam-azaldi-2026-11",
       "start": "2026-11-19T00:00:00Z",
       "end": "2027-01-15T00:00:00Z",
