@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Mail, FileText, Shield, UserX, Swords, Tent, Route, Trophy, Moon, Sparkles, Instagram, Users, Snowflake, Flame } from 'lucide-react'
+import { Mail, FileText, Shield, UserX, Swords, Tent, Route, Trophy, Moon, Sparkles, Instagram, Youtube, Users, Snowflake, Flame } from 'lucide-react'
 import { SectionHeading } from '../components/Status'
 import StoreBadges from '../yelken/StoreBadges'
 import { storeStatus } from '../yelken/stores'
@@ -9,6 +9,17 @@ import legal from '../kurultay/legal.json'
 
 
 const PILLAR_ICONS = [<Tent key="0" size={20} />, <Moon key="1" size={20} />, <Route key="2" size={20} />, <Users key="3" size={20} />, <Sparkles key="4" size={20} />, <Flame key="5" size={20} />]
+/**
+ * Kurultay'ın hesapları. TikTok kullanıcı adı 29 Aralık 2026'dan sonra
+ * kurultay.game olacak; o gün bağlantıyı da güncelle.
+ */
+const SOCIAL = [
+  { label: 'Instagram', href: 'https://www.instagram.com/kurultay.game', icon: <Instagram size={16} /> },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@kurultay_steppe', icon: null },
+  { label: 'YouTube', href: 'https://www.youtube.com/@cmracardev', icon: <Youtube size={16} /> },
+  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61595916320067', icon: null },
+  { label: 'X', href: 'https://x.com/cmracar', icon: null },
+]
 const FEATURE_ICONS = [<Swords key="0" size={22} />, <Route key="1" size={22} />, <Users key="2" size={22} />, <Sparkles key="3" size={22} />, <Flame key="4" size={22} />, <Snowflake key="5" size={22} />, <Trophy key="6" size={22} />]
 
 /**
@@ -25,7 +36,7 @@ const COPY = {
     body: 'Kara Tuğ birliği bozkırı yakıyor. Boylar dağınık, otağlar yalnız. Küçük bir obanın beyi Gökbörü olarak obanı kur, gece akınlarına göğüs ger, boyları birleştir ve Kurultay’da Han seçil. Akın Yolu’nda atını sonsuz yolda sür. Türkçe, İngilizce, İspanyolca ve Rusça.',
     loop: 'Oyun döngüsü',
     pillars: ['Gündüz kur', 'Gece savun', 'Göç et', 'Kurultay', 'Destan', 'Akın Yolu'],
-    videos: 'Tanıtım videoları: Instagram',
+    videos: 'Takip et',
     trailerLabel: 'Fragman',
     trailer: 'RVUGlli1AgE',
     shotsLabel: 'Ekranlar',
@@ -69,7 +80,7 @@ const COPY = {
     body: 'The Black Banner is burning the steppe. The clans are scattered, the great tents alone. As Gökbörü, chief of a small camp, build your camp, hold back the night raids, unite the clans and be named Khan at the Kurultay. On the Raid Road, ride an endless trail. In Turkish, English, Spanish and Russian.',
     loop: 'Game loop',
     pillars: ['Build by day', 'Defend by night', 'Migrate', 'The Kurultay', 'The saga', 'Raid Road'],
-    videos: 'Promo videos: Instagram',
+    videos: 'Follow',
     trailerLabel: 'Trailer',
     trailer: '6ddK4Uxq6OY',
     shotsLabel: 'Screens',
@@ -166,14 +177,21 @@ export default function KurultayView({ lang }: { lang: Lang }) {
                   </li>
                 ))}
               </ol>
-              <a
-                href="https://www.instagram.com/cmracardev"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="mt-6 inline-flex items-center gap-2 text-sm text-white/70 transition hover:text-white"
-              >
-                <Instagram size={18} /> {c.videos}
-              </a>
+              <p className="mb-3 mt-8 font-mono text-xs uppercase tracking-[0.08em] text-white/50">{c.videos}</p>
+              <ul className="flex flex-wrap gap-x-5 gap-y-2">
+                {SOCIAL.map(s => (
+                  <li key={s.label}>
+                    <a
+                      href={s.href}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="inline-flex items-center gap-1.5 text-sm text-white/70 transition hover:text-white"
+                    >
+                      {s.icon} {s.label}
+                    </a>
+                  </li>
+                ))}
+              </ul>
             </aside>
           </div>
 

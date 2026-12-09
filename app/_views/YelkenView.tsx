@@ -1,6 +1,6 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Mail, FileText, Shield, Languages, Grid3x3, Search, Anchor, Sailboat, Flag, UserX, Swords, Youtube, Instagram, Compass, BookOpen, CalendarDays, Gem } from 'lucide-react'
+import { Mail, FileText, Shield, Languages, Grid3x3, Search, Anchor, Sailboat, Flag, UserX, Swords, Youtube, Compass, BookOpen, CalendarDays, Gem } from 'lucide-react'
 import Status, { SectionHeading } from '../components/Status'
 import { href, type Lang } from '../i18n'
 import legal from '../yelken/legal.json'
@@ -77,8 +77,6 @@ function Wordmark({ name, subtitle }: { name: string; subtitle?: string }) {
 
 /** YouTube kanalı: @cmracardev. Yatay fragman liste dışı, Shorts herkese açık. */
 const CHANNEL = 'https://www.youtube.com/@cmracardev'
-/** Instagram: @cmracardev — uygulamaların videoları ve tanıtımları. */
-const INSTAGRAM = 'https://www.instagram.com/cmracardev'
 /**
  * Galeri tek sırada ve **eşit yükseklikte**: sütun genişlikleri videoların
  * en-boy oranından (16:9 → 256, 9:16 → 81; eşit yükseklikte genişlik oranı
@@ -256,14 +254,6 @@ export default function YelkenView({ lang }: { lang: Lang }) {
           <div className="mb-8 flex flex-wrap items-end justify-between gap-4">
             <p className="font-mono text-xs uppercase tracking-[0.08em] text-white/50">{c.videosLabel}</p>
             <div className="flex flex-wrap gap-5">
-              <a
-                href={INSTAGRAM}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="inline-flex items-center gap-2 text-sm text-white/70 transition hover:text-white"
-              >
-                <Instagram size={18} /> Instagram
-              </a>
               <a
                 href={CHANNEL}
                 target="_blank"

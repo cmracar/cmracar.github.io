@@ -224,8 +224,8 @@ export default function HomeView({ lang }: { lang: Lang }) {
           <p className="mt-5 max-w-2xl leading-relaxed text-muted">{c.apps.body}</p>
           <p className="mt-4 text-sm text-muted">
             {c.apps.videos}{' '}
-            <a href="https://www.instagram.com/cmracardev" target="_blank" rel="noopener noreferrer" className="link-underline text-ink">
-              Instagram @cmracardev
+            <a href="https://www.instagram.com/kurultay.game" target="_blank" rel="noopener noreferrer" className="link-underline text-ink">
+              Instagram @kurultay.game
             </a>{' '}
             ·{' '}
             <a href="https://www.youtube.com/@cmracardev" target="_blank" rel="noopener noreferrer" className="link-underline text-ink">
