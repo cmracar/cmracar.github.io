@@ -10,14 +10,14 @@
     "tr": {
       "privacy": {
         "title": "Gizlilik Politikası",
-        "updated": "Son güncelleme: 30 Kasım 2026",
-        "intro": "Kurultay'ı hesapsız, misafir olarak oynayabilirsiniz. Hesap yalnızca Haftanın Akını'nda herkesle aynı sıralamada yarışmak ve bir boya (klana) katılmak için gerekir; giriş iOS'ta Apple veya Google, Android'de Google ile yapılır. Misafir oynarken oyun ilerlemeniz yalnızca cihazınızda kalır; giriş yaparsanız ilerlemeniz hesabınızda da saklanır (bulut kaydı) ve sıralama skorlarınız sunucumuza gider; reklamlar Google AdMob ile gösterilir, reklamlarımızın sonucu Meta ile ölçülür. Hesabınızı istediğiniz an oyunun içinden silebilirsiniz.",
+        "updated": "Son güncelleme: 30 Aralık 2026",
+        "intro": "Kurultay'ı hesapsız, misafir olarak oynayabilirsiniz. Hesap yalnızca sıralamalarda ve düelloda başka oyuncularla yarışmak, arkadaş eklemek, sohbet etmek ve bir boya (klana) katılmak için gerekir; giriş iOS'ta Apple veya Google, Android'de Google ile yapılır. Misafir oynarken oyun ilerlemeniz yalnızca cihazınızda kalır; giriş yaparsanız ilerlemeniz hesabınızda da saklanır (bulut kaydı) ve sıralama skorlarınız sunucumuza gider; reklamlar Google AdMob ile gösterilir, kendi reklamlarımızın sonucu Google, Meta ve TikTok ile ölçülür, oyunun nasıl oynandığını PostHog ile izleriz. Hesabınızı istediğiniz an oyunun içinden silebilirsiniz.",
         "sections": [
           {
             "heading": "Cihazınızda kalan veriler",
             "body": [
-              "Misafir olarak oynarken şunlar yalnızca cihazınızda durur ve sunucumuza gönderilmez (giriş yaparsanız aşağıdaki bulut kaydına da yazılır):",
-              "• Oyun ilerlemesi: sürmekte olan sefer, Kut, Şan, rütbe, malzemeler, Kam Ağacı, Gökbörü'nün teçhizatı ve yetenekleri, Bozkır Haritası ve boy dostlukları\n• Günlük hediye, Bey'in Buyrukları ve Haftanın Akını deneme hakları\n• Tercihler: dil, müzik, ses, titreşim ve ekran sarsıntısı ayarları",
+              "Misafir olarak oynarken şunlar cihazınızda durur, sunucumuza kaydedilmez (giriş yaparsanız aşağıdaki bulut kaydına da yazılır; ilerlemenizin istatistiklere giren özeti \"Satın almalar ve istatistik\" bölümünde anlatılır):",
+              "• Oyun ilerlemesi: sürmekte olan sefer, Kut, Şan, rütbe, malzemeler, Kam Ağacı, Gökbörü'nün teçhizatı ve yetenekleri, Bozkır Haritası, Karakol ve boy dostlukları\n• Günlük hediye, Bey'in Buyrukları ve Haftanın Destanı deneme hakları\n• Tercihler: dil, müzik, ses, titreşim ve ekran sarsıntısı ayarları",
               "Uygulamayı silerseniz bu veriler cihazınızdan da silinir."
             ]
           },
@@ -25,16 +25,18 @@
             "heading": "Sunucumuzda saklanan veriler",
             "body": [
               "Apple veya Google ile giriş yaptığınızda şunlar saklanır:",
-              "• Hesap bilgileri: giriş sağlayıcınızın bize ilettiği e-posta adresi (Apple ile girişte gizli aktarım adresi olabilir), Google ile girişte adınız ve profil fotoğrafı bağlantınız, hesabınıza ait bir kullanıcı kimliği ve giriş tarihleri\n• Sıralama profili: ilk girişte bir kez seçtiğiniz takma ad ve herkese açık kahraman profiliniz (rütbe, Şan, Güç, teçhizat ve at seviyeleri, görünüş, kazanılan Haftanın Sancakları)\n• Şikayet ve engelleme: bir oyuncuyu şikayet ederseniz kullanıcı kimliğiniz, şikayet edilen oyuncu ve neden saklanır; engellediğiniz oyuncular cihazınızda ve bulut kaydınızda tutulur\n• Haftanın Akını skorları: hafta, en iyi denemenizin Şanı, dayandığınız gece sayısı, zaferle bitip bitmediği ve haftanın harita tohumu\n• Bulut kaydı: yukarıdaki oyun ilerlemesinin bir kopyası (sürmekte olan sefer, Kut, Şan, malzemeler, Kam Ağacı, teçhizat, yetenekler, dostluklar, günlük hediye, buyruklar, Haftanın Akını hakları ve oyun tercihleri); yeni cihazda ya da yeniden kurulumda ilerlemenizi geri getirmek için\n• Boy (klan): katıldığınız boyun adı, üyeliğiniz ve rütbeniz, boy savaşı koşularınızın puanları ve günlük katkılarınız; boy sohbetinde yazdığınız mesajlar (en çok 200 karakter; boy başına son 500 mesaj tutulur) ve hazır mesajlar\n• Davet: kişisel davet kodunuz, kodu giren hesap ve davetin geçerli sayılıp sayılmadığı; davet koduyla geldiyseniz hangi koddan geldiğiniz",
-              "Boy sohbetini yalnızca aynı boyun üyeleri görür. Mesajlar kaba sözlere karşı süzülür; her mesajı şikayet edebilir, yazan oyuncuyu engelleyebilirsiniz; üç ayrı boydaş şikayet ederse mesaj gizlenir; boyun Han'ı ve Beyleri mesajları silebilir. Şikayetler incelenir ve kurallara aykırı hesaplara işlem yapılır; sorularınız için cemreacar94@gmail.com adresine yazabilirsiniz.",
-              "Diğer oyuncular yalnızca takma adınızı, skorlarınızı ve kahraman profilinizi görür. Takma adlar kaba sözlere karşı süzülür; birkaç oyuncunun şikayet ettiği ad gizlenir; her oyuncuyu profilinden şikayet edebilir ya da engelleyebilirsiniz. E-posta adresiniz, adınız ve profil fotoğrafınız kimseye gösterilmez.",
+              "• Hesap bilgileri: giriş sağlayıcınızın bize ilettiği e-posta adresi (Apple ile girişte gizli aktarım adresi olabilir), Google ile girişte adınız ve profil fotoğrafı bağlantınız, hesabınıza ait bir kullanıcı kimliği ve giriş tarihleri\n• Sıralama profili: seçtiğiniz takma ad ve onu kaç kez değiştirdiğiniz, isterseniz seçtiğiniz ülke bayrağı (konumunuzdan bulunmaz, doğrulanmaz) ve herkese açık kahraman profiliniz (rütbe, Şan, Güç, teçhizat ve at seviyeleri, yetenekler, görünüş, kazanılan Haftanın Sancakları)\n• Şikayet ve engelleme: bir oyuncuyu şikayet ederseniz kullanıcı kimliğiniz, şikayet edilen oyuncu ve neden saklanır; engellediğiniz oyuncular cihazınızda ve bulut kaydınızda tutulur\n• Haftanın Destanı skorları: hafta, en iyi denemenizin Şanı, dayandığınız gece sayısı, zaferle bitip bitmediği ve haftanın harita tohumu\n• Akın Yolu skorları: günlük ve aylık en iyi koşularınızın puanı\n• Düellolar: rakibiniz, iki tarafın puanı, yolu ve Gücü, sonuç, Nam ve lig geçmişiniz; hile şüphesi doğuran koşular için inceleme kaydı\n• Arkadaşlar: arkadaşlarınız, arkadaşlık istekleri, birbirinize gönderdiğiniz hazır sözler, armağanlar ve meydan okumalar\n• Kazanılan sıralama ve boy ödülleri, aynı ödül iki kez verilmesin diye\n• Bulut kaydı: yukarıdaki oyun ilerlemesinin bir kopyası (sürmekte olan sefer, Kut, Şan, malzemeler, Kam Ağacı, teçhizat, yetenekler, dostluklar, günlük hediye, buyruklar, Haftanın Destanı hakları ve oyun tercihleri); yeni cihazda ya da yeniden kurulumda ilerlemenizi geri getirmek için\n• Boy (klan): katıldığınız boyun adı, üyeliğiniz, rütbeniz ve başvurularınız, en son ne zaman çevrimiçi olduğunuz, bağışlarınız, boy savaşı koşularınızın puanları, etkinliklerdeki ve günlük katkılarınız, boy için yaptığınız satın almalar; boy sohbetinde yazdığınız mesajlar (en çok 200 karakter; boy başına son 500 mesaj tutulur) ve hazır mesajlar\n• Dünya sohbeti: herkese açık sohbette yazdığınız mesajlar (en çok 200 karakter), dili ve kime cevap verdiğiniz; önemli başarılarınızın (bir beyi yenmek gibi) takma adınızla duyurulması; kural ihlalinde verilen yazma kısıtlaması, nedeni ve ilgili mesaj\n• Davet: kişisel davet kodunuz, kodu giren hesap ve davetin geçerli sayılıp sayılmadığı; davet koduyla geldiyseniz hangi koddan geldiğiniz\n• Bildirim belirteci: izin verdiyseniz, \"Bildirimler\" bölümünde anlatıldığı gibi",
+              "Boy sohbetini ve son çevrimiçi olduğunuz zamanı yalnızca aynı boyun üyeleri görür; arkadaşlarınız da en son kaç gün önce oynadığınızı görür. Mesajlar kaba sözlere karşı süzülür; her mesajı şikayet edebilir, yazan oyuncuyu engelleyebilirsiniz; üç ayrı boydaş şikayet ederse mesaj gizlenir; boyun Han'ı ve Beyleri mesajları silebilir. Şikayetler incelenir ve kurallara aykırı hesaplara işlem yapılır; sorularınız için cemreacar94@gmail.com adresine yazabilirsiniz.",
+              "Dünya sohbetini giriş yapmış bütün oyuncular görür; kişisel bilgilerinizi yazmayın. Yazabilmek için hesabın belirli bir süredir açık olması ve oyunda ilerlemiş olmak gerekir. Mesajlar kaba sözlere karşı süzülür, bağlantı ve telefon numarası paylaşılamaz; her mesajı şikayet edebilir, yazan oyuncuyu engelleyebilirsiniz. Üç ayrı oyuncunun şikayet ettiği mesaj gizlenir ve yazanın dünya sohbetine yazması bir süre ya da kalıcı olarak durdurulur; kısa sürede üst üste kaba mesaj yazmak da aynı sonucu doğurur. Durdurma olunca takma adınız, ilgili mesaj ve neden, incelenmesi için geliştiriciye Telegram üzerinden iletilir. Kam ve Ulak gerçek oyuncu değil, oyunun karakterleridir. Mesajlar yaklaşık üç gün görünür; sunucuda en çok son 5.000 mesaj tutulur. Oyun mikrofonunuzu kullanmaz; konuşarak yazma, telefonunuzun klavyesinin kendi özelliğidir.",
+              "Diğer oyuncular takma adınızı, seçtiyseniz bayrağınızı, skorlarınızı, düello sonuçlarınızı, boyunuzu ve kahraman profilinizi görür. Takma adlar kaba sözlere karşı süzülür; birkaç oyuncunun şikayet ettiği ad gizlenir; her oyuncuyu profilinden şikayet edebilir ya da engelleyebilirsiniz. E-posta adresiniz, adınız ve profil fotoğrafınız kimseye gösterilmez.",
               "Bu veriler Supabase altyapısında, Avrupa Birliği'ndeki (Frankfurt) sunucularda tutulur. Hesabınız durduğu sürece saklanır ve hesabınızı sildiğinizde silinir."
             ]
           },
           {
             "heading": "Hesabınızı silme",
             "body": [
-              "Hesabınız, takma adınız, bulut kaydınız, bütün sıralama skorlarınız, boy üyeliğiniz ve davet kayıtlarınız kalıcı olarak silinir. Boy sohbetinde yazdığınız mesajlar adınızdan ayrılır; boyun sohbet geçmişinde adsız kalabilir ve boy başına son 500 mesajdan eskisi zaten silinir.",
+              "Hesabınız, takma adınız, bulut kaydınız, bütün sıralama skorlarınız, düello ve arkadaş kayıtlarınız, bildirim belirteciniz, boy üyeliğiniz ve davet kayıtlarınız kalıcı olarak silinir. Dünya sohbetindeki mesajlarınız da silinir. Boy sohbetinde yazdığınız mesajlar adınızdan ayrılır; boyun sohbet geçmişinde adsız kalabilir ve boy başına son 500 mesajdan eskisi zaten silinir.",
+              "Satın alma kayıtları (sipariş kimliği, ürün, tutar, abonelik durumu) hesabınıza bağlı tutulmaz ve muhasebe ile iade takibi için kalır. Kullanım istatistikleri hesabınıza bağlı olmadığı için hesapla birlikte silinmez. Google Analytics for Firebase'e giden ölçüm kayıtları hesabınızın rastgele kimliğini taşımış olabilir; ad ya da e-posta içermez ve Google'daki saklama süresi dolunca silinir. Daha erken silinmesini isterseniz hesabınızı silmeden önce bize yazın.",
               "Cihazınızdaki oyun ilerlemesinin kopyası silinmez; uygulamayı silerek kaldırabilirsiniz.",
               "Uygulamaya artık erişiminiz yoksa, giriş yaptığınız e-posta adresini belirterek bize yazın; hesabınızı 30 gün içinde sileriz."
             ]
@@ -42,18 +44,18 @@
           {
             "heading": "Bildirimler",
             "body": [
-              "Hatırlatmalar (günlük hediye, Haftanın Akını, obanızın sizi beklemesi) cihazınızda planlanır ve içeriği cihazınızdan çıkmaz.",
-              "Düello bildirimleri (biri size düello açtığında, düello sonuçlandığında ya da süresi dolmak üzereyken) sunucumuzdan gelir. Bunun için, izin verirseniz, cihazınızın bildirim belirteci (Firebase Cloud Messaging), uygulama dilinizle ve hesap kimliğinizle birlikte sunucumuza kaydedilir; yalnızca bildirimi size iletmek için kullanılır, üçüncü taraflarla paylaşılmaz. Hesabınızı sildiğinizde ya da Ayarlar'dan düello bildirimlerini kapattığınızda belirteç silinir.",
+              "Hatırlatmalar (günlük hediye, etkinlikler, boyunuzun savaşı, obanızın ve bölüğünüzün sizi beklemesi) cihazınızda planlanır ve içeriği cihazınızdan çıkmaz.",
+              "Düello bildirimleri (biri size düello açtığında, düello sonuçlandığında ya da süresi dolmak üzereyken) sunucumuzdan gelir. Bunun için, izin verirseniz, cihazınızın bildirim belirteci (Firebase Cloud Messaging), uygulama dilinizle ve hesap kimliğinizle birlikte sunucumuza kaydedilir; yalnızca bildirimi size iletmek için kullanılır. İletimi Google'ın Firebase Cloud Messaging hizmeti, iOS'ta ayrıca Apple'ın bildirim hizmeti yapar; reklam için kullanılmaz ve başka kimseyle paylaşılmaz. Hesabınızı sildiğinizde ya da Ayarlar'dan düello bildirimlerini kapattığınızda belirteç silinir.",
               "İzin vermezseniz bildirimler kapalı kalır, oyunun geri kalanı normal çalışır."
             ]
           },
           {
             "heading": "Reklamlar",
             "body": [
-              "Kurultay ücretsizdir ve Google AdMob reklamlarıyla desteklenir. Reklamların çoğu ödüllüdür: yalnızca siz bir ödül için izlemeyi seçtiğinizde açılır. Ayrıca göçte yeni yurda varınca ara sıra bir geçiş reklamı gösterilebilir.",
-              "AdMob, reklam gösterebilmek için IP adresinize, ülke/şehir düzeyinde konumunuza, cihaz ve işletim sistemi bilgilerinize ve reklam etkileşimlerinize erişebilir; Android'de reklam kimliğinizi (Advertising ID) de kullanır. Hesabınız, e-postanız ve oyun ilerlemeniz AdMob'a gönderilmez.",
+              "Kurultay ücretsizdir ve Google AdMob reklamlarıyla desteklenir. Reklamların çoğu ödüllüdür: yalnızca siz bir ödül için izlemeyi seçtiğinizde açılır. Ayrıca göçte yeni yurda varınca, kazanılan bir gecenin ardından, Akın Yolu'nda ve düello ya da boy savaşı koşusu bitince ara sıra geçiş reklamı gösterilebilir. Reklamsız Oba'yı aldıysanız ya da Bey Fermanı aboneliğiniz sürüyorsa geçiş reklamı çıkmaz.",
+              "AdMob, reklam gösterebilmek için IP adresinize, IP adresinizden tahmin edilen ülke/şehir düzeyinde konumunuza, cihaz ve işletim sistemi bilgilerinize ve reklam etkileşimlerinize erişebilir; Android'de reklam kimliğinizi (Advertising ID) de kullanır. Oyun cihazınızın konum iznini hiç istemez. Hesabınız, e-postanız ve oyun ilerlemeniz AdMob'a gönderilmez.",
               "Daha çok reklam bulunabilmesi için AdMob, reklam isteğini uyumlulaştırma ortaklarına da iletebilir: Unity Ads (Unity Technologies), Liftoff Monetize (Vungle) ve Mintegral. Bu durumda bu ortaklar da reklam göstermek ve ölçmek için aynı türden verileri işler (IP adresi, cihaz bilgisi, reklam kimliği ve reklam etkileşimleri); onayınız ve izleme izniniz onlara da iletilir. Bu verileri nasıl işledikleri: unity.com/legal/game-player-and-app-user-privacy-policy, liftoff.io/privacy-policy, mintegral.com/en/privacy",
-              "iOS'ta, ilk gecenizi atlattıktan sonra Apple'ın izleme izni penceresi bir kez açılır. İzin verirseniz AdMob size daha uygun reklamlar gösterebilir ve reklam kimliğiniz (IDFA) reklam ölçümü için kullanılır. İzin vermezseniz IDFA'ya erişilmez; yalnızca kişiselleştirilmemiş ve veri işlemesi kısıtlanmış reklam istenir. Oyunun hiçbir bölümü bu izne bağlı değildir; kararınızı iPhone Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden istediğiniz an değiştirebilirsiniz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de iOS'ta yalnızca kişiselleştirilmemiş reklam istenir.",
+              "iOS'ta, oyunu ilk açtığınızda Apple'ın izleme izni penceresi bir kez açılır. İzin verirseniz AdMob size daha uygun reklamlar gösterebilir ve reklam kimliğiniz (IDFA) reklam ölçümü için kullanılır. İzin vermezseniz IDFA'ya erişilmez; yalnızca kişiselleştirilmemiş ve veri işlemesi kısıtlanmış reklam istenir. Oyunun hiçbir bölümü bu izne bağlı değildir; kararınızı iPhone Ayarlar → Gizlilik ve Güvenlik → İzleme bölümünden istediğiniz an değiştirebilirsiniz. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de iOS'ta yalnızca kişiselleştirilmemiş reklam istenir.",
               "Android'de, bulunduğunuz yerin mevzuatı gerektiriyorsa (Avrupa Ekonomik Alanı, Birleşik Krallık, İsviçre) oyun açılışta Google'ın onay ekranını gösterir ve onay alınmadan kişiselleştirilmiş reklam isteği yapılmaz. Kararınızı sonradan Ayarlar → Hesap → \"Reklam gizliliği seçenekleri\" ile değiştirebilirsiniz. Reklam kimliğinizi cihaz ayarlarından da sıfırlayabilir ya da kapatabilirsiniz.",
               "Google'ın bu verileri nasıl işlediği: policies.google.com/technologies/partner-sites"
             ]
@@ -67,19 +69,28 @@
             ]
           },
           {
+            "heading": "Reklam ölçümü (TikTok)",
+            "body": [
+              "Kurultay'ı TikTok'taki reklamlarla da tanıtıyoruz. Bu reklamların işe yarayıp yaramadığını görmek için oyunda TikTok'un uygulama olayları aracı (TikTok Business SDK) bulunur. TikTok'a şunlar gider: uygulamanın kurulması ve açılması, kurulumun ertesi günü oyuna dönülmesi, ilk gecenin atlatılması, rütbe atlama, mağaza satın almalarının ürünü ve tutarı ve gösterilen reklamların tahmini geliri; bunlarla birlikte cihaz modeli, işletim sistemi, dil, ekran boyutu ve ağ türü gibi cihaz bilgileri, IP adresi, uygulama için rastgele üretilmiş bir kimlik, TikTok aracının kendi hata ve çalışma kayıtları, Android'de reklam kimliği (Advertising ID) ve oyunun hangi kaynaktan kurulduğu, iOS'ta yalnızca izin verdiyseniz IDFA. Hesabınız, adınız, e-postanız ve oyun kaydınız TikTok'a gönderilmez.",
+              "TikTok bu bilgiyi, reklamlarımızı görenlerden kaçının oyunu kurduğunu bize göstermek ve reklam gösterimini iyileştirmek için kullanır; TikTok'un bu veriyi nasıl işlediği kendi politikasına tabidir: tiktok.com/legal/privacy-policy. iOS'ta izleme izni penceresini cevaplamadan TikTok aracı çalışmaz; izin vermediyseniz IDFA'nızı almaz.",
+              "Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de TikTok aracı hiç çalışmaz. Cihazınızın bölgesi ABD ise TikTok'un sınırlı veri kullanımı (Limited Data Use) açıktır. Ayarlar → Hesap → Kullanım istatistikleri kapalıyken TikTok'a da hiçbir olay gönderilmez."
+            ]
+          },
+          {
             "heading": "Reklam ölçümü (Google Analytics for Firebase)",
             "body": [
-              "Kurultay'ı Google reklamlarıyla da tanıtıyoruz. Bu reklamların sonucunu ölçmek için oyunda Google Analytics for Firebase bulunur. Google'a şunlar gider: uygulamanın kurulması ve açılması, oturum süresi, ilk gecenin atlatılması, belirli gecelere ulaşılması, rütbe atlama, seferin ve Akın Yolu koşusunun sonucu, sonuna kadar izlenen ödüllü reklamlar, AdMob reklam gösterimleri ve gelirleri ve mağaza satın almaları; bunlarla birlikte cihaz ve işletim sistemi bilgisi, ülke düzeyinde konum, uygulama için rastgele bir kimlik, Android'de reklam kimliği ve iOS'ta yalnızca izleme izni verdiyseniz IDFA. Hesabınız ve e-postanız gönderilmez.",
+              "Kurultay'ı Google reklamlarıyla da tanıtıyoruz. Bu reklamların sonucunu ölçmek için oyunda Google Analytics for Firebase bulunur. Google'a şunlar gider: uygulamanın kurulması ve açılması, oturum süresi, ilk gecenin atlatılması, belirli gecelere ulaşılması, rütbe atlama, seferin ve Akın Yolu koşusunun sonucu, ertesi gün ve ilk hafta içinde oyuna dönülmesi, giriş adımları (Apple ya da Google), bir boyu inceleme, boya katılma, boy kurma ya da değiştirme, oyun içi anketlere verdiğiniz cevap, sonuna kadar izlenen ödüllü reklamlar, AdMob reklam gösterimleri ve gelirleri ve mağaza satın almaları; bunlarla birlikte cihaz ve işletim sistemi bilgisi, ülke düzeyinde konum, uygulama için rastgele bir kimlik, Android'de reklam kimliği ve iOS'ta yalnızca izleme izni verdiyseniz IDFA. Giriş yaptıysanız, hesabınız için rastgele üretilmiş kullanıcı kimliği de gönderilir; böylece hangi reklamımızın boya katılan oyuncular getirdiğini görürüz. Bu kimlik adınızı, takma adınızı ya da e-postanızı içermez, bunlar Google Analytics'e gönderilmez. Hesaptan çıkınca ya da kullanım istatistiklerini kapatınca kimlik gönderilmez.",
               "Google bu bilgiyi bize toplu raporlar ve reklam ölçümü sunmak için kullanır; işleyişi Google'ın politikasına tabidir: policies.google.com/privacy. Avrupa Ekonomik Alanı, Birleşik Krallık ve İsviçre'de reklam amaçlı izinler kapalıdır (Google'ın izin modu: reklam depolama, reklam kullanıcı verisi ve kişiselleştirme reddedilmiş olarak gönderilir). Ayarlar → Hesap → Kullanım istatistikleri kapalıyken Firebase hiçbir veri toplamaz.",
-              "Android'de oyun, Google Play'in kurulum bilgisinden oyunun hangi kaynaktan kurulduğunu bir kez okur (Google reklamı, Meta reklamı ya da Play Store araması gibi kampanya etiketi). Bu kişisel bir bilgi değildir; yalnızca reklamlarımızın işe yarayıp yaramadığını görmek için anonim kullanım istatistiklerine eklenir."
+              "Android'de oyun, Google Play'in kurulum bilgisinden oyunun hangi kaynaktan kurulduğunu bir kez okur (Google reklamı, Meta reklamı ya da Play Store araması gibi kampanya etiketi). Bu bilgi yalnızca reklamlarımızın işe yarayıp yaramadığını görmek için kullanım istatistiklerine eklenir."
             ]
           },
           {
             "heading": "Satın almalar ve istatistik",
             "body": [
-              "Uygulama içi satın almalar (Yada Taşı paketleri, Reklamsız Oba, Başlangıç Paketi) Apple App Store ya da Google Play üzerinden yapılır. Ödeme bilgileriniz (kart, adres) bize hiç ulaşmaz; ödemeyi mağaza alır ve bize yalnızca hangi ürünün alındığını ve işlem kimliğini bildirir.",
+              "Uygulama içi satın almalar (Yada Taşı paketleri, Reklamsız Oba, güç ürünleri, görünüşler ve paketler, boy ürünleri, Bey Fermanı aylık aboneliği) Apple App Store ya da Google Play üzerinden yapılır. Ödeme bilgileriniz (kart, adres) bize hiç ulaşmaz; ödemeyi mağaza alır ve bize yalnızca hangi ürünün alındığını ve işlem kimliğini bildirir.",
               "Aldığınız ürünlerin etkisi (taşlar, reklamsız durum) ve son işlem kimlikleri, aynı ürün iki kez verilmesin diye cihazınızda saklanır; giriş yaptıysanız bulut kaydınıza da girer. Reklamsız Oba, mağazanın \"Satın alımları geri yükle\" özelliğiyle yeni cihazda geri gelir.",
-              "Oyunu geliştirmek için anonim kullanım verisi toplanır: uygulamanın açılması, gecelerin ve seferlerin sonucu, kurulan binalar, açılan ekranlar, reklam gösterimleri ve tahmini gelirleri, satın alınan ürünün türü ve oyundaki ilerlemeniz (rütbe, Şan, oyuna başladığınız gün). Her olayla birlikte uygulama sürümü, cihaz modeli, ekran boyutu, işletim sistemi sürümü, dil ayarı ve cihaz için rastgele üretilmiş bir kimlik gönderilir. Bu veri hesabınıza, adınıza ya da e-posta adresinize bağlanmaz; konumunuz çözümlenmez, IP adresi saklanmaz ve reklam kimliği kullanılmaz. Veri PostHog'un Avrupa Birliği'ndeki altyapısında tutulur. Ayarlar → Hesap → Kullanım istatistikleri anahtarıyla istediğiniz an kapatabilirsiniz; kapalıyken hiçbir olay gönderilmez. Oyun bir hatayla karşılaşırsa hatayı düzeltebilmemiz için hata iletisi, koddaki yeri ve uygulama sürümü bu istatistiklerle gönderilir; kişisel veri içermez."
+              "Mağazanın verdiği makbuz, gerçek olup olmadığı denetlensin diye sunucumuza gider. Sunucuda sipariş kimliği, ürün, mağaza, tutar ve para birimi; abonelikte ayrıca aboneliğin durumu ve bitiş tarihi tutulur. Bu kayıtlar hesabınıza bağlanmaz. Boy ürünlerinde ise ürün boyun hazinesine eklendiği için sipariş hesabınızla birlikte kaydedilir ve hesabınızı silince silinir. Yeni satış, iade ve abonelik değişiklikleri geliştiriciye Telegram ile, adınız ve hesabınız olmadan bildirilir.",
+              "Oyunu geliştirmek için, hesabınıza bağlanmayan kullanım verisi toplanır: uygulamanın açılması, gecelerin ve seferlerin sonucu, kurulan binalar, açılan ekranlar, değiştirilen ayarlar, etkinlik, düello ve boy adımları, davet ve paylaşım, anket cevapları, reklam gösterimleri ve tahmini gelirleri, satın alınan ürün, fiyatı, para birimi ve mağazanın sipariş kimliği ve oyundaki ilerlemeniz (rütbe, Şan, oyuna başladığınız gün). Her olayla birlikte uygulama sürümü, cihaz modeli, bellek miktarı, ekran boyutu, işletim sistemi sürümü, dil ayarı, Android'de oyunun hangi kaynaktan kurulduğu ve cihaz için rastgele üretilmiş bir kimlik gönderilir. Bu veri hesabınıza, adınıza ya da e-posta adresinize bağlanmaz; konumunuz çözümlenmez, IP adresi saklanmaz ve reklam kimliği kullanılmaz. Veri PostHog'un Avrupa Birliği'ndeki altyapısında tutulur. Ayarlar → Hesap → Kullanım istatistikleri anahtarıyla istediğiniz an kapatabilirsiniz; kapalıyken hiçbir olay gönderilmez. Oyun hata verirse, donarsa ya da beklenmedik biçimde kapanırsa nedenini bulabilmemiz için hata iletisi, koddaki yeri ve uygulama sürümü; akıcılık ölçümleri (kare hızı gibi); Android 11 ve sonrasında ayrıca telefonun oyunun önceki kapanışı için tuttuğu kayıt (neden, kullanılan bellek, teknik iz) bu istatistiklerle gönderilir. Bunlara adınız, e-postanız ya da mesajlarınız eklenmez."
             ]
           },
           {
@@ -98,7 +109,7 @@
           {
             "heading": "Haklarınız",
             "body": [
-              "KVKK ve GDPR kapsamında hakkınızda hangi verilerin tutulduğunu öğrenme, düzeltilmesini ya da silinmesini isteme haklarınız var. Hesabınızı oyunun içinden kendiniz silebilirsiniz; diğer talepleriniz için bize yazabilirsiniz. Kişisel bilgilerinizi satmıyor ve para karşılığı paylaşmıyoruz."
+              "KVKK ve GDPR kapsamında hakkınızda hangi verilerin tutulduğunu öğrenme, düzeltilmesini ya da silinmesini isteme haklarınız var. Hesabınızı oyunun içinden kendiniz silebilirsiniz; diğer talepleriniz için bize yazabilirsiniz. Kişisel bilgilerinizi para karşılığı satmıyoruz. Reklam göstermek ve ölçmek için Google, Meta, TikTok ve reklam ortaklarıyla paylaşılan veriler yukarıda anlatılmıştır; bazı ülke ve eyaletlerin yasaları bunu \"paylaşma\" sayar. Bunu izleme iznini vermeyerek, reklam kimliğinizi ve kullanım istatistiklerini kapatarak sınırlayabilirsiniz."
             ]
           },
           {
@@ -111,7 +122,7 @@
       },
       "terms": {
         "title": "Kullanım Koşulları",
-        "updated": "Son güncelleme: 5 Kasım 2026",
+        "updated": "Son güncelleme: 30 Aralık 2026",
         "intro": "Kurultay'ı indirerek veya kullanarak bu koşulları kabul etmiş olursunuz.",
         "sections": [
           {
@@ -129,8 +140,15 @@
           {
             "heading": "Hesap ve sıralama",
             "body": [
-              "Hesabınız tek kişiliktir; başkasına devredemezsiniz. Sıralamada görünecek takma adı ilk girişte bir kez siz seçersiniz. Kaba, nefret içeren, başkasını taklit eden ya da kişisel bilgi içeren adlar ve uygunsuz davranış kabul edilmez: böyle bir ad gizlenir, hesap kapatılabilir.",
+              "Hesabınız tek kişiliktir; başkasına devredemezsiniz. Sıralamada görünecek takma adı siz seçersiniz. Kaba, nefret içeren, başkasını taklit eden ya da kişisel bilgi içeren adlar ve uygunsuz davranış kabul edilmez: böyle bir ad gizlenir, hesap kapatılabilir.",
               "Sıralamanın adil kalması için hile, oyunu değiştirme, otomatik oynatma ya da skor sunucusunu kötüye kullanma yasaktır. Böyle bir durumda ilgili skorları silme ve hesabı kapatma hakkı saklıdır."
+            ]
+          },
+          {
+            "heading": "Sohbet ve topluluk",
+            "body": [
+              "Boy sohbetinde, dünya sohbetinde, takma adlarda ve boy adlarında hakaret, nefret, tehdit, taciz, cinsel içerik, reklam, dolandırıcılık ve kişisel bilgi paylaşmak yasaktır; bunlara hoşgörü gösterilmez. Yazdıklarınızdan siz sorumlusunuz.",
+              "Her mesajı ve oyuncuyu oyunun içinden şikayet edebilir, oyuncuyu engelleyebilirsiniz. Kurala aykırı mesajı gizleme ya da silme, yazma hakkını bir süre ya da kalıcı olarak durdurma ve hesabı kapatma hakkı saklıdır."
             ]
           },
           {
@@ -142,9 +160,10 @@
           {
             "heading": "Uygulama içi satın almalar",
             "body": [
-              "Oyunda isteğe bağlı satın almalar vardır: Yada Taşı paketleri, Reklamsız Oba ve bir kez alınabilen Başlangıç Paketi. Oyunun tamamı satın almadan oynanabilir; Haftanın Akını'nda güç herkes için eşittir.",
+              "Oyunda isteğe bağlı satın almalar vardır: Yada Taşı paketleri, Reklamsız Oba, güç ürünleri, görünüşler ve paketler, boy ürünleri ve Bey Fermanı aylık aboneliği. Oyunun tamamı satın almadan oynanabilir; Haftanın Destanı'nda güç herkes için eşittir.",
               "Ödeme ve iade, satın almayı yaptığınız mağazanın (Apple App Store, Google Play) kurallarına tabidir; iade talebi mağaza üzerinden yapılır. Tüketilen ürünler (harcanan taşlar) geri alınamaz.",
-              "Reklamsız Oba geçiş reklamlarını kaldırır; ödüllü reklamlar isteğe bağlı olarak kalır."
+              "Reklamsız Oba kalıcı olarak, Bey Fermanı abonelik sürdükçe geçiş reklamlarını kaldırır; ödüllü reklamlar isteğe bağlı olarak kalır.",
+              "Bey Fermanı aylık bir aboneliktir. Fiyatı satın almadan önce gösterilir ve mağaza hesabınızdan alınır. Dönem bitmeden en az 24 saat önce iptal etmezseniz her ay kendiliğinden yenilenir. İstediğiniz an App Store ya da Google Play'in abonelik ayarlarından iptal edebilirsiniz; haklarınız ödenmiş dönemin sonuna kadar sürer. Uygulamayı ya da hesabınızı silmek aboneliği iptal etmez."
             ]
           },
           {
@@ -156,7 +175,7 @@
           {
             "heading": "Hizmetin sürekliliği",
             "body": [
-              "Uygulama \"olduğu gibi\" sunulur. Kesintisiz veya hatasız çalışacağı garanti edilmez. Oyunun, sıralamanın ya da Haftanın Akını'nın bir bölümünü veya tamamını değiştirme ya da sonlandırma hakkı saklıdır."
+              "Uygulama \"olduğu gibi\" sunulur. Kesintisiz veya hatasız çalışacağı garanti edilmez. Oyunun, sıralamanın ya da Haftanın Destanı'nın bir bölümünü veya tamamını değiştirme ya da sonlandırma hakkı saklıdır."
             ]
           },
           {
@@ -175,7 +194,7 @@
       },
       "deletion": {
         "title": "Kurultay — Hesap Silme",
-        "updated": "Son güncelleme: 18 Kasım 2026",
+        "updated": "Son güncelleme: 30 Aralık 2026",
         "intro": "Bu sayfa, Cemre Acar tarafından geliştirilen Kurultay oyunundaki hesabınızı ve ona bağlı verileri nasıl sileceğinizi anlatır.",
         "sections": [
           {
@@ -194,15 +213,17 @@
           {
             "heading": "Silinen veriler",
             "body": [
-              "• Hesap bilgileri: e-posta adresi, ad, profil fotoğrafı bağlantısı, kullanıcı kimliği ve giriş tarihleri\n• Sıralama profili: takma ad\n• Haftanın Akını skorlarının tümü\n• Bulut kaydı: hesaptaki oyun ilerlemesi kopyası\n• Boy üyeliği, boy savaşı koşuları ve katkılarınız ile davet kayıtlarınız",
-              "Sunucumuzda, adınızdan ayrılmış boy sohbeti mesajları dışında silme sonrasında saklanan ek bir veri yoktur."
+              "• Hesap bilgileri: e-posta adresi, ad, profil fotoğrafı bağlantısı, kullanıcı kimliği ve giriş tarihleri\n• Sıralama profili: takma ad, seçtiğiniz bayrak ve kahraman profili\n• Haftanın Destanı ve Akın Yolu skorlarının tümü, düello kayıtları\n• Arkadaşlarınız, istekler, hazır sözler ve armağanlar\n• Dünya sohbetinde yazdığınız mesajlar\n• Bildirim belirteci\n• Bulut kaydı: hesaptaki oyun ilerlemesi kopyası\n• Boy üyeliği, boy savaşı koşuları, bağış ve katkılarınız, boy için yaptığınız satın almaların kaydı ve davet kayıtlarınız",
+              "Silme sonrasında kalanlar aşağıda yazılıdır."
             ]
           },
           {
             "heading": "Silinmeyen veriler",
             "body": [
               "Cihazınızdaki oyun ilerlemesi sunucuda değil telefonunuzda durur; uygulamayı silerek kaldırabilirsiniz.",
-              "Boy sohbetindeki mesajlarınız silinmez ama adınızdan ayrılır (adsız görünür); yeni mesajlar geldikçe boyun son 500 mesajı dışında kalanlar kendiliğinden silinir."
+              "Boy sohbetindeki mesajlarınız silinmez ama adınızdan ayrılır (adsız görünür); yeni mesajlar geldikçe boyun son 500 mesajı dışında kalanlar kendiliğinden silinir.",
+              "Satın alma kayıtları (sipariş kimliği, ürün, tutar, abonelik durumu) hesabınıza bağlı tutulmaz ve muhasebe ile iade takibi için kalır. Kullanım istatistikleri hesabınıza bağlı olmadığı için hesapla birlikte silinmez. Google Analytics for Firebase'e giden ölçüm kayıtları hesabınızın rastgele kimliğini taşımış olabilir; ad ya da e-posta içermez ve Google'daki saklama süresi dolunca silinir. Daha erken silinmesini isterseniz hesabınızı silmeden önce bize yazın.",
+              "Hesabınızı silmek Bey Fermanı aboneliğinizi iptal etmez; aboneliği App Store ya da Google Play'in abonelik ayarlarından ayrıca iptal edin."
             ]
           }
         ]
@@ -211,14 +232,14 @@
     "en": {
       "privacy": {
         "title": "Privacy Policy",
-        "updated": "Last updated: 30 November 2026",
-        "intro": "You can play Kurultay without an account, as a guest. An account is only needed to compete on the shared Raid of the Week leaderboard and to join a clan (Boy); you sign in with Apple or Google on iOS and with Google on Android. As a guest your game progress stays only on your device; if you sign in, your progress is also kept in your account (cloud save) and your leaderboard scores reach our server; ads are served by Google AdMob and the results of our own ads are measured with Meta. You can delete your account at any time from inside the game.",
+        "updated": "Last updated: 30 December 2026",
+        "intro": "You can play Kurultay without an account, as a guest. An account is only needed to compete with other players on the leaderboards and in duels, add friends, chat and join a clan (Boy); you sign in with Apple or Google on iOS and with Google on Android. As a guest your game progress stays only on your device; if you sign in, your progress is also kept in your account (cloud save) and your leaderboard scores reach our server; ads are served by Google AdMob and the results of our own ads are measured with Google, Meta and TikTok, and we use PostHog to see how the game is played. You can delete your account at any time from inside the game.",
         "sections": [
           {
             "heading": "Data that stays on your device",
             "body": [
-              "While you play as a guest the following stays only on your device and is never sent to our server (if you sign in it is also written to the cloud save below):",
-              "• Game progress: the current campaign, Kut, Glory, rank, materials, the Kam Tree, Gökbörü's gear and skills, the Steppe Map and clan friendships\n• Daily gift, the Bey's Orders and Raid of the Week attempts\n• Preferences: language, music, sound, vibration and screen shake settings",
+              "While you play as a guest the following is kept on your device and is not stored on our server (if you sign in it is also written to the cloud save below; the summary of your progress that goes into statistics is described under \"Purchases and statistics\"):",
+              "• Game progress: the current campaign, Kut, Glory, rank, materials, the Kam Tree, Gökbörü's gear and skills, the Steppe Map, the Outpost and clan friendships\n• Daily gift, the Bey's Orders and Weekly Saga attempts\n• Preferences: language, music, sound, vibration and screen shake settings",
               "If you uninstall the app, this data is removed from your device too."
             ]
           },
@@ -226,16 +247,18 @@
             "heading": "Data stored on our server",
             "body": [
               "When you sign in with Apple or Google we store:",
-              "• Account details: the email address your sign-in provider shares with us (with Apple this may be a private relay address), your name and profile picture link when you use Google, a user ID for your account and sign-in dates\n• Leaderboard profile: the nickname you choose once when you first sign in, and your public hero profile (rank, Glory, Power, gear and horse levels, look, Weekly Banners won)\n• Reports and blocks: if you report a player we store your user ID, the reported player and the reason; players you block are kept on your device and in your cloud save\n• Raid of the Week scores: the week, the Glory of your best attempt, the number of nights you survived, whether it ended in victory and the week's map seed\n• Cloud save: a copy of the game progress above (current campaign, Kut, Glory, materials, Kam Tree, gear, skills, friendships, daily gift, orders, Raid of the Week attempts and game preferences), used to bring your progress back on a new device or after reinstalling\n• Clan (Boy): the name of the clan you join, your membership and rank, the scores of your clan-war runs and your daily contributions; the messages you write in clan chat (up to 200 characters; the last 500 messages per clan are kept) and quick messages\n• Invites: your personal invite code, the account that entered it and whether the invite counted; if you arrived with an invite code, which code it was",
-              "Only members of the same clan can see clan chat. Messages are filtered for rude words; you can report any message and block the player who wrote it; a message is hidden once three different clan members report it; a clan's Han and Beys can delete messages. Reports are reviewed and accounts that break the rules are dealt with; you can write to cemreacar94@gmail.com with questions.",
-              "Other players only see your nickname, your scores and your hero profile. Nicknames are filtered for offensive words; a nickname reported by several players is hidden, and you can report or block any player from their profile. Your email address, name and profile picture are never shown to anyone.",
+              "• Account details: the email address your sign-in provider shares with us (with Apple this may be a private relay address), your name and profile picture link when you use Google, a user ID for your account and sign-in dates\n• Leaderboard profile: the nickname you choose and how many times you changed it, the country flag you may choose to show (it is not taken from your location and is not verified), and your public hero profile (rank, Glory, Power, gear and horse levels, skills, look, Weekly Banners won)\n• Reports and blocks: if you report a player we store your user ID, the reported player and the reason; players you block are kept on your device and in your cloud save\n• Weekly Saga scores: the week, the Glory of your best attempt, the number of nights you survived, whether it ended in victory and the week's map seed\n• Raid Road scores: the points of your best daily and monthly rides\n• Duels: your opponent, both sides' score, distance and Power, the result, your Renown and league history; a review record for rides that look like cheating\n• Friends: your friends, friend requests, and the preset phrases, gifts and challenges you send each other\n• Leaderboard and clan rewards you have collected, so the same reward is not given twice\n• Cloud save: a copy of the game progress above (current campaign, Kut, Glory, materials, Kam Tree, gear, skills, friendships, daily gift, orders, Weekly Saga attempts and game preferences), used to bring your progress back on a new device or after reinstalling\n• Clan (Boy): the name of the clan you join, your membership, rank and applications, when you were last online, your donations, the scores of your clan-war runs, your event and daily contributions, and purchases you made for the clan; the messages you write in clan chat (up to 200 characters; the last 500 messages per clan are kept) and quick messages\n• World chat: the messages you write in the public chat (up to 200 characters), their language and whom you replied to; announcements of your notable achievements (such as defeating a lord) with your nickname; any writing restriction given for breaking the rules, its reason and the message concerned\n• Invites: your personal invite code, the account that entered it and whether the invite counted; if you arrived with an invite code, which code it was\n• Notification token: if you allowed it, as described under \"Notifications\"",
+              "Only members of the same clan can see clan chat and when you were last online; your friends can also see how many days ago you last played. Messages are filtered for rude words; you can report any message and block the player who wrote it; a message is hidden once three different clan members report it; a clan's Han and Beys can delete messages. Reports are reviewed and accounts that break the rules are dealt with; you can write to cemreacar94@gmail.com with questions.",
+              "World chat is visible to every signed-in player; please don't share personal information there. To write, an account must have been open for a while and have progressed in the game. Messages are filtered for rude words, and links and phone numbers can't be shared; you can report any message and block the player who wrote it. A message reported by three different players is hidden and its author is stopped from writing in world chat for a time or permanently; writing several offensive messages in a short time has the same result. When this happens, your nickname, the message concerned and the reason are sent to the developer through Telegram for review. Kam and the Herald are game characters, not real players. Messages stay visible for about three days; at most the last 5,000 messages are kept on the server. The game does not use your microphone; writing by voice is a feature of your phone's own keyboard.",
+              "Other players see your nickname, your flag if you chose one, your scores, duel results, clan and hero profile. Nicknames are filtered for offensive words; a nickname reported by several players is hidden, and you can report or block any player from their profile. Your email address, name and profile picture are never shown to anyone.",
               "This data is kept on Supabase infrastructure, on servers in the European Union (Frankfurt). It is kept for as long as your account exists and is deleted when you delete your account."
             ]
           },
           {
             "heading": "Deleting your account",
             "body": [
-              "Your account, nickname, cloud save, all your leaderboard scores, your clan membership and your invite records are permanently deleted. Messages you wrote in clan chat are detached from your name; they may remain in the clan's chat history without a name, and anything older than the last 500 messages per clan is deleted anyway.",
+              "Your account, nickname, cloud save, all your leaderboard scores, your duel and friend records, your notification token, your clan membership and your invite records are permanently deleted. Your world chat messages are deleted too. Messages you wrote in clan chat are detached from your name; they may remain in the clan's chat history without a name, and anything older than the last 500 messages per clan is deleted anyway.",
+              "Purchase records (order ID, product, amount, subscription status) are not linked to your account and are kept for accounting and refunds. Usage statistics are not linked to your account, so they are not deleted with it. Measurement records sent to Google Analytics for Firebase may carry the random ID of your account; they contain no name or email and are deleted when Google's retention period ends. If you want them deleted sooner, write to us before you delete your account.",
               "The copy of your game progress on this device is not deleted; you can remove it by uninstalling the app.",
               "If you no longer have access to the app, write to us from the email address you signed in with; we will delete your account within 30 days."
             ]
@@ -243,18 +266,18 @@
           {
             "heading": "Notifications",
             "body": [
-              "Reminders (daily gift, Raid of the Week, your camp waiting for you) are scheduled on your device and their content never leaves it.",
-              "Duel notifications (when someone challenges you, when a duel is decided or about to expire) come from our server. If you allow notifications, your device's notification token (Firebase Cloud Messaging) is stored on our server together with your app language and account ID; it is used only to deliver the notification to you and is not shared with third parties. The token is deleted when you delete your account or turn off duel notifications in Settings.",
+              "Reminders (daily gift, events, your clan's war, your camp and your company waiting for you) are scheduled on your device and their content never leaves it.",
+              "Duel notifications (when someone challenges you, when a duel is decided or about to expire) come from our server. If you allow notifications, your device's notification token (Firebase Cloud Messaging) is stored on our server together with your app language and account ID; it is used only to deliver the notification to you. Delivery is done by Google's Firebase Cloud Messaging and, on iOS, also Apple's notification service; the token is not used for ads and is not shared with anyone else. The token is deleted when you delete your account or turn off duel notifications in Settings.",
               "If you don't grant permission, notifications stay off and the rest of the game works normally."
             ]
           },
           {
             "heading": "Ads",
             "body": [
-              "Kurultay is free and supported by Google AdMob ads. Most ads are rewarded: they only play when you choose to watch one for a reward. An interstitial ad may occasionally be shown when you arrive at a new camp during migration.",
-              "To show ads, AdMob may access your IP address, country/city-level location, device and operating system information and ad interactions; on Android it also uses your Advertising ID. Your account, email and game progress are not sent to AdMob.",
+              "Kurultay is free and supported by Google AdMob ads. Most ads are rewarded: they only play when you choose to watch one for a reward. An interstitial ad may also occasionally be shown when you arrive at a new camp during migration, after a night you won, on the Raid Road, and when a duel or clan-war run ends. If you bought Ad-free Camp or have an active Bey's Decree subscription, interstitial ads are not shown.",
+              "To show ads, AdMob may access your IP address, country/city-level location estimated from your IP address, device and operating system information and ad interactions; on Android it also uses your Advertising ID. The game never asks for your device's location permission. Your account, email and game progress are not sent to AdMob.",
               "To find more ads, AdMob may also pass the ad request to its mediation partners: Unity Ads (Unity Technologies), Liftoff Monetize (Vungle) and Mintegral. In that case these partners process the same kinds of data to show and measure ads (IP address, device information, advertising ID and ad interactions); your consent and tracking choice are passed on to them as well. How they use this data: unity.com/legal/game-player-and-app-user-privacy-policy, liftoff.io/privacy-policy, mintegral.com/en/privacy",
-              "On iOS, Apple's tracking permission prompt appears once, after you survive your first night. If you allow it, AdMob can show you more relevant ads and your advertising identifier (IDFA) is used for ad measurement. If you don't, the IDFA is not accessed and only non-personalised ads with restricted data processing are requested. No part of the game depends on this permission; you can change your choice at any time in iPhone Settings → Privacy & Security → Tracking. In the European Economic Area, the United Kingdom and Switzerland only non-personalised ads are requested on iOS.",
+              "On iOS, Apple's tracking permission prompt appears once, when you first open the game. If you allow it, AdMob can show you more relevant ads and your advertising identifier (IDFA) is used for ad measurement. If you don't, the IDFA is not accessed and only non-personalised ads with restricted data processing are requested. No part of the game depends on this permission; you can change your choice at any time in iPhone Settings → Privacy & Security → Tracking. In the European Economic Area, the United Kingdom and Switzerland only non-personalised ads are requested on iOS.",
               "On Android, where the law requires it (European Economic Area, United Kingdom, Switzerland), the game shows Google's consent screen at launch and no personalised ad request is made without consent. You can change your choice later in Settings → Account → \"Ad privacy options\". You can also reset or turn off your advertising ID in your device settings.",
               "How Google uses this data: policies.google.com/technologies/partner-sites"
             ]
@@ -268,19 +291,28 @@
             ]
           },
           {
+            "heading": "Ad measurement (TikTok)",
+            "body": [
+              "We also promote Kurultay with ads on TikTok. To see whether those ads work, the game includes TikTok's app events tool (TikTok Business SDK). The following reaches TikTok: installing and opening the app, returning to the game the day after installing, surviving the first night, ranking up, the product and amount of store purchases and the estimated revenue of ads shown; together with device information such as model, operating system, language, screen size and network type, IP address, a random identifier generated for the app, the TikTok tool's own error and performance records, the Advertising ID and the source the game was installed from on Android and, on iOS, the IDFA only if you allowed tracking. Your account, name, email and game save are not sent to TikTok.",
+              "TikTok uses this to show us how many people who saw our ads installed the game and to improve ad delivery; how TikTok processes this data is governed by its own policy: tiktok.com/legal/privacy-policy. On iOS the TikTok tool does not run until you answer the tracking permission prompt; if you did not allow tracking, it does not get your IDFA.",
+              "In the European Economic Area, the United Kingdom and Switzerland the TikTok tool does not run at all. If your device region is the United States, TikTok's Limited Data Use is on. While Settings → Account → Usage statistics is off, no events are sent to TikTok either."
+            ]
+          },
+          {
             "heading": "Ad measurement (Google Analytics for Firebase)",
             "body": [
-              "We also promote Kurultay with Google ads. To measure the results of those ads, the game includes Google Analytics for Firebase. The following reaches Google: installing and opening the app, session length, surviving the first night, reaching certain nights, ranking up, the outcome of runs and Raid Road rides, rewarded ads watched to the end, AdMob ad impressions and their revenue, and store purchases; together with device and OS information, country-level location, a random app identifier, the Advertising ID on Android and, on iOS, the IDFA only if you allowed tracking. Your account and email are not sent.",
+              "We also promote Kurultay with Google ads. To measure the results of those ads, the game includes Google Analytics for Firebase. The following reaches Google: installing and opening the app, session length, surviving the first night, reaching certain nights, ranking up, the outcome of runs and Raid Road rides, returning the next day and within the first week, sign-in steps (Apple or Google), viewing, joining, founding or changing a clan, your answers to in-game polls, rewarded ads watched to the end, AdMob ad impressions and their revenue, and store purchases; together with device and OS information, country-level location, a random app identifier, the Advertising ID on Android and, on iOS, the IDFA only if you allowed tracking. If you are signed in, the randomly generated user ID of your account is also sent, so we can see which of our ads bring players who join clans. This ID does not contain your name, nickname or email, and those are not sent to Google Analytics. The ID is not sent once you sign out or turn off usage statistics.",
               "Google uses this to provide us with aggregated reports and ad measurement; its processing is governed by Google's policy: policies.google.com/privacy. In the European Economic Area, the United Kingdom and Switzerland advertising consents are off (Google consent mode: ad storage, ad user data and personalisation are sent as denied). While Settings → Account → Usage statistics is off, Firebase collects nothing.",
-              "On Android the game reads once, from Google Play's install information, which source the game was installed from (a campaign label such as a Google ad, a Meta ad or a Play Store search). This is not personal information; it is only added to the anonymous usage statistics so we can see whether our ads work."
+              "On Android the game reads once, from Google Play's install information, which source the game was installed from (a campaign label such as a Google ad, a Meta ad or a Play Store search). It is only added to the usage statistics so we can see whether our ads work."
             ]
           },
           {
             "heading": "Purchases and statistics",
             "body": [
-              "In-app purchases (Yada Stone packs, Ad-free Camp, Starter Pack) are made through the Apple App Store or Google Play. Your payment details (card, address) never reach us; the store takes the payment and only tells us which product was bought and its transaction ID.",
+              "In-app purchases (Yada Stone packs, Ad-free Camp, power items, looks and bundles, clan items, the Bey's Decree monthly subscription) are made through the Apple App Store or Google Play. Your payment details (card, address) never reach us; the store takes the payment and only tells us which product was bought and its transaction ID.",
               "The effect of your purchases (stones, ad-free status) and recent transaction IDs are stored on your device so a product is never granted twice; if you are signed in they are also part of your cloud save. Ad-free Camp returns on a new device through the store's \"Restore purchases\".",
-              "To improve the game we collect anonymous usage data: app opens, the outcome of nights and runs, buildings placed, screens opened, ad impressions and their estimated revenue, the type of product purchased and your progress in the game (rank, Glory, the day you started playing). Each event carries the app version, device model, screen size, OS version, language setting and a randomly generated identifier for the device. This data is not linked to your account, name or email address; your location is not resolved, IP addresses are not stored and no advertising ID is used. The data is held on PostHog infrastructure in the European Union. You can turn it off at any time with Settings → Account → Usage statistics; while it is off, no events are sent. When the game hits an error, the error message, the place in the code and the app version are sent with these statistics so we can fix it; no personal data is included."
+              "The receipt from the store is sent to our server to check that it is genuine. The server keeps the order ID, product, store, amount and currency and, for a subscription, its status and expiry date. These records are not linked to your account. For clan items the product is added to the clan's treasury, so the order is stored with your account and deleted when you delete it. New sales, refunds and subscription changes are reported to the developer through Telegram, without your name or account.",
+              "To improve the game we collect usage data that is not linked to your account: app opens, the outcome of nights and runs, buildings placed, screens opened, settings changed, event, duel and clan steps, invites and sharing, poll answers, ad impressions and their estimated revenue, the product purchased with its price, currency and store order ID, and your progress in the game (rank, Glory, the day you started playing). Each event carries the app version, device model, amount of memory, screen size, OS version, language setting, on Android the source the game was installed from, and a randomly generated identifier for the device. This data is not linked to your account, name or email address; your location is not resolved, IP addresses are not stored and no advertising ID is used. The data is held on PostHog infrastructure in the European Union. You can turn it off at any time with Settings → Account → Usage statistics; while it is off, no events are sent. If the game hits an error, freezes or closes unexpectedly, the error message, the place in the code and the app version are sent with these statistics so we can find the cause, together with smoothness measurements (such as frame rate) and, on Android 11 and later, the record your phone keeps of how the game last closed (reason, memory used, technical trace). Your name, email and messages are not added to these."
             ]
           },
           {
@@ -299,7 +331,7 @@
           {
             "heading": "Your rights",
             "body": [
-              "Under the GDPR and Turkish data protection law (KVKK) you have the right to know what data is held about you and to ask for it to be corrected or deleted. You can delete your account yourself from inside the game; for other requests, write to us. We do not sell your personal information or share it for money."
+              "Under the GDPR and Turkish data protection law (KVKK) you have the right to know what data is held about you and to ask for it to be corrected or deleted. You can delete your account yourself from inside the game; for other requests, write to us. We do not sell your personal information for money. The data shared with Google, Meta, TikTok and ad partners to show and measure ads is described above; the laws of some countries and states count this as \"sharing\". You can limit it by not allowing tracking, turning off your advertising ID and turning off usage statistics."
             ]
           },
           {
@@ -312,7 +344,7 @@
       },
       "terms": {
         "title": "Terms of Use",
-        "updated": "Last updated: November 5, 2026",
+        "updated": "Last updated: 30 December 2026",
         "intro": "By downloading or using Kurultay you agree to these terms.",
         "sections": [
           {
@@ -330,8 +362,15 @@
           {
             "heading": "Account and leaderboard",
             "body": [
-              "Your account is for you alone and cannot be transferred. You choose the nickname shown on the leaderboard once, when you first sign in. Offensive, hateful, impersonating or personal-information nicknames and abusive behaviour are not tolerated: such a nickname is hidden and the account may be closed.",
+              "Your account is for you alone and cannot be transferred. You choose the nickname shown on the leaderboard. Offensive, hateful, impersonating or personal-information nicknames and abusive behaviour are not tolerated: such a nickname is hidden and the account may be closed.",
               "To keep the leaderboard fair, cheating, modifying the game, automated play and abuse of the score server are forbidden. In such cases we reserve the right to remove the scores concerned and to close the account."
+            ]
+          },
+          {
+            "heading": "Chat and community",
+            "body": [
+              "Insults, hate, threats, harassment, sexual content, advertising, scams and sharing personal information are forbidden in clan chat, world chat, nicknames and clan names; there is no tolerance for them. You are responsible for what you write.",
+              "You can report any message or player and block any player from inside the game. We reserve the right to hide or delete messages that break the rules, to suspend writing for a time or permanently, and to close the account."
             ]
           },
           {
@@ -343,9 +382,10 @@
           {
             "heading": "In-app purchases",
             "body": [
-              "The game offers optional purchases: Yada Stone packs, Ad-free Camp and a one-time Starter Pack. The whole game can be played without buying anything; in the Raid of the Week power is equal for everyone.",
+              "The game offers optional purchases: Yada Stone packs, Ad-free Camp, power items, looks and bundles, clan items and the Bey's Decree monthly subscription. The whole game can be played without buying anything; in the Weekly Saga power is equal for everyone.",
               "Payment and refunds follow the rules of the store you bought from (Apple App Store, Google Play); refund requests are made through that store. Consumed items (spent stones) cannot be returned.",
-              "Ad-free Camp removes interstitial ads; rewarded ads remain optional."
+              "Ad-free Camp removes interstitial ads permanently, and Bey's Decree while the subscription is active; rewarded ads remain optional.",
+              "Bey's Decree is a monthly subscription. Its price is shown before purchase and charged to your store account. It renews automatically every month unless you cancel at least 24 hours before the current period ends. You can cancel at any time in the subscription settings of the App Store or Google Play; your benefits last until the end of the paid period. Deleting the app or your account does not cancel the subscription."
             ]
           },
           {
@@ -357,7 +397,7 @@
           {
             "heading": "Continuity of service",
             "body": [
-              "The app is provided \"as is\". It is not guaranteed to run without interruption or errors. We reserve the right to change or discontinue any part of the game, the leaderboard or the Raid of the Week."
+              "The app is provided \"as is\". It is not guaranteed to run without interruption or errors. We reserve the right to change or discontinue any part of the game, the leaderboard or the Weekly Saga."
             ]
           },
           {
@@ -376,7 +416,7 @@
       },
       "deletion": {
         "title": "Kurultay — Account Deletion",
-        "updated": "Last updated: 18 November 2026",
+        "updated": "Last updated: 30 December 2026",
         "intro": "This page explains how to delete your account in Kurultay, a game developed by Cemre Acar, and the data linked to it.",
         "sections": [
           {
@@ -395,15 +435,17 @@
           {
             "heading": "Data that is deleted",
             "body": [
-              "• Account details: email address, name, profile picture link, user ID and sign-in dates\n• Leaderboard profile: nickname\n• All Raid of the Week scores\n• Cloud save: the copy of your game progress in your account\n• Clan membership, clan-war runs and contributions, and invite records",
-              "Apart from clan chat messages detached from your name, no additional data is kept on our server after deletion."
+              "• Account details: email address, name, profile picture link, user ID and sign-in dates\n• Leaderboard profile: nickname, the flag you chose and hero profile\n• All Weekly Saga and Raid Road scores and duel records\n• Your friends, requests, preset phrases and gifts\n• The messages you wrote in world chat\n• Notification token\n• Cloud save: the copy of your game progress in your account\n• Clan membership, clan-war runs, donations and contributions, the record of purchases you made for the clan, and invite records",
+              "What remains after deletion is listed below."
             ]
           },
           {
             "heading": "Data that is not deleted",
             "body": [
               "Game progress on your device lives on your phone, not on the server; you can remove it by uninstalling the app.",
-              "Your clan chat messages are not deleted but are detached from your name (they show without a name); as new messages arrive, anything beyond the clan's last 500 messages is removed automatically."
+              "Your clan chat messages are not deleted but are detached from your name (they show without a name); as new messages arrive, anything beyond the clan's last 500 messages is removed automatically.",
+              "Purchase records (order ID, product, amount, subscription status) are not linked to your account and are kept for accounting and refunds. Usage statistics are not linked to your account, so they are not deleted with it. Measurement records sent to Google Analytics for Firebase may carry the random ID of your account; they contain no name or email and are deleted when Google's retention period ends. If you want them deleted sooner, write to us before you delete your account.",
+              "Deleting your account does not cancel a Bey's Decree subscription; cancel it separately in the subscription settings of the App Store or Google Play."
             ]
           }
         ]
