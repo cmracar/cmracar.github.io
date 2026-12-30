@@ -9,15 +9,12 @@ import legal from '../kurultay/legal.json'
 
 
 const PILLAR_ICONS = [<Tent key="0" size={20} />, <Moon key="1" size={20} />, <Route key="2" size={20} />, <Users key="3" size={20} />, <Sparkles key="4" size={20} />, <Flame key="5" size={20} />]
-/**
- * Kurultay'ın hesapları. TikTok kullanıcı adı 29 Aralık 2026'dan sonra
- * kurultay.game olacak; o gün bağlantıyı da güncelle.
- */
+/** Kurultay'ın hesapları (Instagram, TikTok ve Facebook'ta kullanıcı adı kurultay.game). */
 const SOCIAL = [
   { label: 'Instagram', href: 'https://www.instagram.com/kurultay.game', icon: <Instagram size={16} /> },
-  { label: 'TikTok', href: 'https://www.tiktok.com/@kurultay_steppe', icon: null },
+  { label: 'TikTok', href: 'https://www.tiktok.com/@kurultay.game', icon: null },
   { label: 'YouTube', href: 'https://www.youtube.com/@cmracardev', icon: <Youtube size={16} /> },
-  { label: 'Facebook', href: 'https://www.facebook.com/profile.php?id=61595916320067', icon: null },
+  { label: 'Facebook', href: 'https://www.facebook.com/kurultay.game', icon: null },
   { label: 'X', href: 'https://x.com/cmracar', icon: null },
 ]
 const FEATURE_ICONS = [<Swords key="0" size={22} />, <Route key="1" size={22} />, <Users key="2" size={22} />, <Sparkles key="3" size={22} />, <Flame key="4" size={22} />, <Snowflake key="5" size={22} />, <Trophy key="6" size={22} />]
