@@ -301,6 +301,35 @@
         "es": "Ir a Duelos",
         "ru": "К дуэлям"
       }
+    },
+    {
+      "id": "yenilikler-0230",
+      "start": "2026-12-31T00:00:00Z",
+      "end": "2027-02-15T00:00:00Z",
+      "minVersion": "0.2.30",
+      "action": "whatsnew",
+      "title": {
+        "tr": "Bozkır yenilendi: Fetih başladı!",
+        "en": "The steppe is renewed: Conquest begins!",
+        "es": "La estepa se renueva: ¡empieza la Conquista!",
+        "ru": "Степь обновилась: завоевание началось!",
+        "de": "Die Steppe ist neu: Die Eroberung beginnt!"
+      },
+      "body": {
+        "tr": "• Fetih: sınırda Karakol'unu kur, asker topla; köyleri, kasabaları ve surlu şehirleri al. Aldığın her yer obana haraç gönderir.\n• Boy savaşları: Kale Kuşatması'nda hafta içi boyunla düşman kalesine akın et, hafta sonu surunu savun. Öbür modlardaki emeğin artık burada da güç verir.\n• Kayıp Boyun İzi: kurdun izini sür, sisin ardındaki yedi otağı bul. Etkinlikler Takvim'de.\n• Kam Ağacı dallandı: 18 yeni yoldan kendininkini seç.\n• Usta İşi: kılıcına, yayına, mızrağına ve eyerine yeni biçimler döv.\n• Beylerin yeni hamleleri var; her silahın da üç temel yeteneği.\n• Düello Sandığı: üç düello kazan, sandığı aç.\n• Yeni Kahraman ve Mağaza ekranları, yenilenen grafikler, daha akıcı oyun.",
+        "en": "• Conquest: build your Outpost on the border, gather soldiers, take villages, towns and walled cities. Every place you take sends tribute to your camp.\n• Clan battles: in the Fortress Siege, raid the enemy fortress with your clan on weekdays and defend your wall at the weekend. Your work in other modes now adds strength here.\n• The Lost Clan's Trail: follow the wolf and find seven tents in the mist. See the Calendar.\n• The Kam Tree branches: choose your own from 18 new paths.\n• Masterwork: forge new forms for your sword, bow, spear and saddle.\n• Warlords have new moves, and every weapon has three basic skills.\n• Duel Chest: win three duels and open the chest.\n• New Hero and Store screens, refreshed graphics, smoother play.",
+        "es": "• Conquista: levanta tu Puesto en la frontera, reúne soldados y toma aldeas, pueblos y ciudades amuralladas. Cada lugar tomado envía tributo a tu campamento.\n• Batallas de clanes: en el Asedio a la fortaleza, asalta con tu clan la fortaleza enemiga entre semana y defiende tu muralla el fin de semana. Tu esfuerzo en otros modos ahora también suma fuerza aquí.\n• El rastro del clan perdido: sigue al lobo y encuentra siete tiendas en la niebla. Está en el Calendario.\n• El Árbol del Kam se ramifica: elige el tuyo entre 18 caminos nuevos.\n• Obra maestra: forja nuevas formas de espada, arco, lanza y silla.\n• Los señores tienen nuevos ataques y cada arma, tres habilidades básicas.\n• Cofre de duelos: gana tres duelos y ábrelo.\n• Nuevas pantallas de Héroe y Tienda, gráficos renovados y un juego más fluido.",
+        "ru": "• Завоевание: построй Заставу на границе, собери воинов, бери сёла, посады и города за стенами. Каждое взятое место шлёт дань в стойбище.\n• Битвы родов: в Осаде крепости в будни штурмуй с родом вражескую крепость, в выходные держи стену. Твои успехи в других режимах теперь дают силу и здесь.\n• След пропавшего рода: иди за волком и найди семь шатров в тумане. Смотри Календарь.\n• Древо Кама разветвилось: выбери свой из 18 новых путей.\n• Работа мастера: выкуй новый вид меча, лука, копья и седла.\n• У беев новые приёмы, а у каждого оружия три базовых умения.\n• Дуэльный сундук: выиграй три дуэли и открой его.\n• Новые экраны героя и лавки, обновлённая графика, более плавная игра.",
+        "de": "• Eroberung: Bau deinen Vorposten an der Grenze, sammle Soldaten und nimm Dörfer, Kleinstädte und befestigte Städte ein. Jeder eroberte Ort schickt Tribut in dein Lager.\n• Clankämpfe: Greif in der Festungsbelagerung unter der Woche mit deinem Clan die feindliche Festung an und verteidige am Wochenende deine Mauer. Was du in anderen Modi leistest, gibt dir jetzt auch hier Stärke.\n• Spur des verlorenen Clans: Folge dem Wolf und finde sieben Zelte im Nebel. Schau in den Kalender.\n• Der Kam-Baum verzweigt sich: Wähle deinen aus 18 neuen Pfaden.\n• Meisterwerk: Schmiede neue Formen für Schwert, Bogen, Lanze und Sattel.\n• Kriegsherren haben neue Angriffe, jede Waffe drei Grundfähigkeiten.\n• Duelltruhe: Gewinne drei Duelle und öffne sie.\n• Neue Helden- und Ladenansicht, überarbeitete Grafik, flüssigeres Spiel."
+      },
+      "button": {
+        "tr": "Yenilikleri Gör",
+        "en": "See What's New",
+        "es": "Ver novedades",
+        "ru": "Что нового",
+        "de": "Neues ansehen"
+      },
+      "art": "News_BoyWar"
     }
   ]
 }
