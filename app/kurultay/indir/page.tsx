@@ -14,7 +14,7 @@ export const metadata = {
     title: 'Kurultay: Bozkır Savaşı',
     description: 'Obanı kur, gece akınlarını karşıla, göç et ve bozkırda Han seçil. Ücretsiz.',
     url: 'https://www.cemreacar.com/kurultay/indir',
-    images: ['/kurultay/screens/tr/01.jpg'],
+    images: ['/kurultay/sahne/paylasim-tr.jpg'],
     type: 'website',
   },
 }

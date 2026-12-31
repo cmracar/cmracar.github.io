@@ -59,13 +59,13 @@ const COPY = {
     },
     kurultay: {
       page: 'Kurultay sayfası',
-      shot: 'Kurultay ekranları: ana ekran, gece savunması, Akın Yolu ve göç kervanı',
+      shot: 'Kurultay sahneleri: oba savunması, kale kuşatması, Karakol ve Akın Yolu',
       tagline: 'Bozkır Savaşı',
-      body: 'Gündüz obanı kur, gece Gökbörü’yü kendin yönetip akınları karşıla, her beş gecede bir beyle yüzleş. Otlak tükenince göç et; Kurultay’da boyları birleştir ve Han seçil. Akın Yolu’nda atını sonsuz yolda sür, ayın ilk 10’una gir.',
-      did: ['Bütün 3D modeller, arayüz çizimleri ve sesler koddan üretiliyor', 'Kahraman yetenekleri, Kara Tuğ’un beyleri, göç ve Kurultay antları', 'Google ve Apple girişiyle haftalık sıralama'],
+      body: 'Gündüz obanı kur, gece Gökbörü’yü kendin yönetip akınları karşıla. Sınırda Karakol’unu kur; köyleri, kasabaları ve surlu şehirleri fethet, boyunla kale kuşat. Akın Yolu’nda atını sonsuz yolda sür, ayın ilk 10’una gir.',
+      did: ['Bütün 3D modeller, arayüz çizimleri ve sesler koddan üretiliyor', 'Oba savunması, Fetih, boy savaşları, düello ve Akın Yolu', 'Google ve Apple girişiyle haftalık sıralama'],
       facts: [
         { label: 'Platform', value: 'iOS · Android' },
-        { label: 'Diller', value: 'Türkçe, İngilizce, İspanyolca, Rusça' },
+        { label: 'Diller', value: 'Türkçe, İngilizce, Almanca, İspanyolca, Rusça' },
         { label: 'Teknoloji', value: 'Unity 6, C#, URP' },
         { label: 'Sunucu', value: 'Supabase' },
       ],
@@ -114,13 +114,13 @@ const COPY = {
     },
     kurultay: {
       page: 'Kurultay page',
-      shot: 'Kurultay screens: home, night defense, the Raid Road and the migration caravan',
+      shot: 'Kurultay scenes: camp defense, castle siege, the Outpost and the Raid Road',
       tagline: 'Steppe War',
-      body: 'Build your camp by day, lead Gökbörü yourself against the night raids and face a chief every fifth night. When the pasture runs dry, migrate; unite the clans at the Kurultay and be named Khan. On the Raid Road, ride an endless trail and reach the month’s top 10.',
-      did: ['All 3D models, UI art and audio are generated from code', 'Hero skills, the Black Banner’s chiefs, migration and clan oaths', 'Weekly leaderboard with Google and Apple sign-in'],
+      body: 'Build your camp by day and lead Gökbörü yourself against the night raids. Raise an Outpost on the border, conquer villages, towns and walled cities, and storm castles with your clan. On the Raid Road, ride an endless trail and reach the month’s top 10.',
+      did: ['All 3D models, UI art and audio are generated from code', 'Camp defense, Conquest, clan sieges, duels and the Raid Road', 'Weekly leaderboard with Google and Apple sign-in'],
       facts: [
         { label: 'Platform', value: 'iOS · Android' },
-        { label: 'Languages', value: 'Turkish, English, Spanish, Russian' },
+        { label: 'Languages', value: 'Turkish, English, German, Spanish, Russian' },
         { label: 'Stack', value: 'Unity 6, C#, URP' },
         { label: 'Backend', value: 'Supabase' },
       ],
@@ -138,7 +138,7 @@ const COPY = {
   },
 }
 
-// Ana sayfadaki Kurultay ekranları: ana ekran, gece, kervan, Kurultay
+// Ana sayfadaki Kurultay sahneleri: oba, kale, Karakol, Akın Yolu
 const KURULTAY_SHOTS = [1, 2, 3, 4]
 
 type Fact = { label: string; value: string }
@@ -240,7 +240,7 @@ export default function HomeView({ lang }: { lang: Lang }) {
               aria-label={c.kurultay.page}
               className="group block self-start overflow-hidden rounded-lg border border-line bg-[#0d0b09] bg-[radial-gradient(ellipse_at_50%_35%,rgba(224,169,72,0.16),transparent_65%)] md:col-span-7"
             >
-              {/* Oyun ekranları (public/kurultay/home/{tr,en}/N.jpg, mağaza ham görüntüleri)
+              {/* Oyun ekranları (public/kurultay/home/{tr,en}/N.jpg, mağaza kareleri)
                   sağa sola kayarak alt alta; üzerine gelince araları açılır */}
               <div className="flex flex-col px-[5%] py-[6%]">
                 {KURULTAY_SHOTS.map((n, i) => (

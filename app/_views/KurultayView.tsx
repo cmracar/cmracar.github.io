@@ -1,14 +1,15 @@
 import Image from 'next/image'
 import Link from 'next/link'
-import { Mail, FileText, Shield, UserX, Swords, Tent, Route, Trophy, Moon, Sparkles, Instagram, Youtube, Users, Snowflake, Flame } from 'lucide-react'
-import { SectionHeading } from '../components/Status'
+import localFont from 'next/font/local'
+import { Mail, FileText, Shield, UserX, Route, Trophy, Sparkles, Instagram, Youtube, Swords, CalendarDays, Hammer, Map, PawPrint, Users, Gift } from 'lucide-react'
 import StoreBadges from '../yelken/StoreBadges'
-import { storeStatus } from '../yelken/stores'
 import { href, type Lang } from '../i18n'
 import legal from '../kurultay/legal.json'
 
+/** Oyunun başlık yazısı (Alegreya SC). Türkçede "i" noktasını koruyan kesim kullanılır. */
+const baslikTr = localFont({ src: '../fonts/AlegreyaSC-Bold-TR.woff', weight: '700', display: 'swap' })
+const baslikEn = localFont({ src: '../fonts/AlegreyaSC-Bold.woff', weight: '700', display: 'swap' })
 
-const PILLAR_ICONS = [<Tent key="0" size={20} />, <Moon key="1" size={20} />, <Route key="2" size={20} />, <Users key="3" size={20} />, <Sparkles key="4" size={20} />, <Flame key="5" size={20} />]
 /** Kurultay'ın hesapları (Instagram, TikTok ve Facebook'ta kullanıcı adı kurultay.game). */
 const SOCIAL = [
   { label: 'Instagram', href: 'https://www.instagram.com/kurultay.game', icon: <Instagram size={16} /> },
@@ -17,106 +18,108 @@ const SOCIAL = [
   { label: 'Facebook', href: 'https://www.facebook.com/kurultay.game', icon: null },
   { label: 'X', href: 'https://x.com/cmracar', icon: null },
 ]
-const FEATURE_ICONS = [<Swords key="0" size={22} />, <Route key="1" size={22} />, <Users key="2" size={22} />, <Sparkles key="3" size={22} />, <Flame key="4" size={22} />, <Snowflake key="5" size={22} />, <Trophy key="6" size={22} />]
+const NEWS_ICONS = [<Map key="0" size={22} />, <Users key="1" size={22} />, <PawPrint key="2" size={22} />, <Sparkles key="3" size={22} />, <Hammer key="4" size={22} />, <Gift key="5" size={22} />]
+const FEATURE_ICONS = [<Route key="0" size={22} />, <Swords key="1" size={22} />, <Trophy key="2" size={22} />, <CalendarDays key="3" size={22} />]
 
 /**
- * Metinler mağaza açıklamasından (kurultay/Docs/store/magaza_metinleri.md);
- * ekranlar Play görselleri (Docs/store/screens/play/{tr,en}_0* → 1600×900,
- * public/kurultay/screens/{tr,en}/0N.jpg; sıra: gece, oba, bey, Gökbörü,
- * Akın Yolu, kervan, Kurultay, harita; 21 Kasım 2026 görselleri).
+ * Metinler 0.2.30 mağaza metninden (kurultay/Docs/store/metin_0230).
+ * Ekranlar mağaza kareleri (Docs/store/magaza/{tr,en}_play_0N_*.jpg, alttaki yazı
+ * şeridi kesilir → 1600×723, public/kurultay/screens/{tr,en}/0N.jpg; sıra: oba,
+ * kale, Karakol, Gökbörü, boy, bey, mağara ve şehir, Akın Yolu).
+ * Kapak: kurultay/tools/store/yeni_yuz.py "zafer" sahnesi → public/kurultay/sahne.
  */
 const COPY = {
   tr: {
-    back: '← Projeler',
+    back: 'Projeler',
     name: 'Kurultay: Bozkır Savaşı',
-    platforms: 'App Store ve Google Play’de ücretsiz · iPhone, iPad ve Android',
-    body: 'Kara Tuğ birliği bozkırı yakıyor. Boylar dağınık, otağlar yalnız. Küçük bir obanın beyi Gökbörü olarak obanı kur, gece akınlarına göğüs ger, boyları birleştir ve Kurultay’da Han seçil. Akın Yolu’nda atını sonsuz yolda sür. Türkçe, İngilizce, İspanyolca ve Rusça.',
-    loop: 'Oyun döngüsü',
-    pillars: ['Gündüz kur', 'Gece savun', 'Göç et', 'Kurultay', 'Destan', 'Akın Yolu'],
-    videos: 'Takip et',
-    trailerLabel: 'Fragman',
-    trailer: 'RVUGlli1AgE',
-    shotsLabel: 'Ekranlar',
+    slogan: 'Kur, koru, fethet',
+    body: 'Bozkırda geçen bir savaş oyunu. Obanı kur, gece akınlarını karşıla, ordunla sınırı geçip köyleri ve surlu şehirleri fethet, boyunla kale kuşat.',
+    platforms: 'Ücretsiz · iPhone, iPad ve Android',
+    follow: 'Takip et',
+    trailerTitle: 'Fragman',
+    trailer: 'PsDJQiUw6wE',
+    shotsTitle: 'Bozkırda seni ne bekliyor?',
     shots: [
-      { title: 'Gece savunması', desc: 'Akıncılar dört yandan gelir; Gökbörü’yü kendin yönet, pala, yay ya da mızrakla, Savaş Narası ve Kılıç Kasırgası ile karşıla.' },
-      { title: 'Gündüz kur', desc: 'Otağın çevresine kule, çit ve yapılar kur; akın gece başlar.' },
-      { title: 'Bey geceleri', desc: 'Her beş gecede bir Kara Tuğ’un beylerinden biri gelir: Kızılmızrak, Demir Tarkan, Kızıl Hatun.' },
-      { title: 'Gökbörü', desc: 'Teçhizatını ve Boz At’ın eşyalarını dövdür, yeteneklerini geliştir, görünüşünü seç.' },
-      { title: 'Akın Yolu', desc: 'Oba yok, yalnız sen ve atın: akıncılar ormandan fırlar, bozkır arkandan yanar; durursan yangın sana yetişir.' },
-      { title: 'Göç', desc: 'Otlak tükenince obanı kağnılara yükle; yolda pusular var, kervanı koru, sürüyü dağıtma.' },
-      { title: 'Kurultay', desc: 'Beylerin boyları otağında toplanır; her ant bir nimet ve bir yük getirir.' },
-      { title: 'Destan', desc: 'Bozkır Haritası’nda bölgeleri fethet; bozkırı birleştir, Han ol.' },
+      { title: 'Obanı kur, koru', desc: 'Gündüz otağının çevresine kuleler, sur ve er çadırları kur. Gece akıncılar dört yandan gelir; Gökbörü’yü savaşın ortasında kendin yönet.' },
+      { title: 'Kaleleri fethet', desc: 'Koçbaşı, merdiven, mancınık ve kuşatma kulesiyle surlu şehirleri al. Aldığın yer obana haraç gönderir.' },
+      { title: 'Karakolunu büyüt', desc: 'Sınırda üssünü kur, asker topla, bölüğünle sefere çık. Yapıların on seviye boyunca büyür.' },
+      { title: 'Gökbörü’yü donat', desc: 'Kılıcını, yayını, mızrağını, zırhını ve atını güçlendir; gücün her seferde biraz daha artar.' },
+      { title: 'Boyunla savaş', desc: 'Bir boya katıl ya da kendi boyunu kur. Hafta içi düşman kalesine birlikte akın edin, hafta sonu surunuzu savunun.' },
+      { title: 'Beyleri devir', desc: 'Her beş gecede bir bey çıkar: Kızılmızrak, Demir Tarkan, Kızıl Hatun. Hamlesini izle, yerini ona göre al.' },
+      { title: 'Mağaraları, şehirleri yağmala', desc: 'Haritadaki her yerin kendi yapısı, savunması ve küçük bir olayı var.' },
+      { title: 'Atını sür', desc: 'Akın Yolu’nda yangın arkandan gelirken sonsuz yolda ilerle; ayın ilk 10’una gir, Yol Beyi ol.' },
     ],
-    featuresLabel: 'Özellikler',
-    features: [
-      { title: 'Kahramanla savun', desc: 'Gökbörü’yü kendin yönet: Kılıç Kasırgası, Kement, Kurt Uluması ve Kut Kalkanı gibi yeteneklerle savaşın ortasına dal.' },
-      { title: 'Göç et', desc: 'Otlak tükenir, mevsim döner. Obanı kağnılara yükle, kervanı pusulardan koru; bereketli otlak, nehir kıyısı, dağ eteği ya da pazar yeri seni bekler.' },
-      { title: 'Kurultay', desc: 'Beyi yenince boylar otağında toplanır; biriyle birleş. Boylarla dostluğun seferden sefere büyür.' },
-      { title: 'Destan', desc: 'Her sefer bir yıl: 20 geceye dayan, Han seçil. Düşsen de Kut ile Kam Ağacı’nı büyütür, Gökbörü’yü güçlendirir, Er’den Alp’e, Bey’den Han’a yükselirsin.' },
-      { title: 'Akın Yolu', desc: 'Kuzeye uzanan sonsuz yolda ne kadar ileri gidersen puanın o kadar büyür. Kam Taşı’nda lütfunu seç, ayın ilk 10’una gir, Yol Beyi ol.' },
-      { title: 'Çile kademeleri', desc: 'Zorluğu kendin seç; Bozkır Haritası’nda bölgeleri fethet.' },
-      { title: 'Haftanın Akını', desc: 'Her hafta herkese aynı harita, aynı akınlar, eşit güç. Hesapla gir, haftalık sıralamada yerini al.' },
-    ],
-    newsLabel: 'Son güncelleme · 0.2.23',
-    newsTitle: 'Yeni oyuncular için baştan yazılan ilk sefer',
+    newsKicker: 'Son güncelleme · 0.2.30',
+    newsTitle: 'Bozkır yenilendi: Fetih başladı!',
     news: [
-      { title: 'Kam’ın Yolu rehberi', desc: 'İlk sefer baştan yazıldı: Kam seni adım adım yürütür, takılırsan parmak hedefi gösterir, Gezin ile ilk keşfe çıkarsın.' },
-      { title: 'Kahramana göre büyüyen binalar', desc: 'Ev, er çadırı, otağ, çit ve kapı artık Gökbörü’nün yanında doğru boyda; oba daha dolu görünür.' },
-      { title: 'Daha korunaklı ilk geceler', desc: 'Gece 1-5’te Otağ daha iyi korunur; Yağmacı Başı düşünce Kam ne yapacağını söyler.' },
-      { title: 'Uyarı ve övgü', desc: 'Hazırlıksız akın çağırırsan uyarı alırsın; kulen ilk okunu atınca Kam överek yolunu gösterir.' },
-      { title: 'Boy Savaşı ve Boy mağazası', desc: 'Hafta içi boyunla düşman kalesini kuşat, hafta sonu surunu savun. Boy mağazasında Akçe Kesesi, Akçe Sandığı, Boy Davulu ve Boy Sancağı var.' },
-      { title: 'Daha az reklam', desc: 'Geçiş reklamı iki gecede bir çıkar; Reklamsız Oba’nın fiyatı düştü.' },
+      { title: 'Fetih', desc: 'Sınırda Karakol’unu kur; önce köyler ve mağaralar, sonra kasabalar, en sonunda surlu şehirler.' },
+      { title: 'Kale Kuşatması', desc: 'Öbür modlardaki emeğin artık boyunun kuşatmasında da güç verir.' },
+      { title: 'Kayıp Boyun İzi', desc: 'Kurdun izini sür, sisin ardındaki yedi otağı bul. Bütün etkinlikler Takvim’de.' },
+      { title: 'Dallanan Kam Ağacı', desc: '18 yeni yoldan kendininkini seç.' },
+      { title: 'Usta İşi', desc: 'Kılıcına, yayına, mızrağına ve eyerine yeni biçimler döv.' },
+      { title: 'Düello Sandığı', desc: 'Üç düello kazan, sandığı aç.' },
     ],
-    stackLabel: 'Teknolojiler',
+    moreTitle: 'Ve dahası',
+    features: [
+      { title: 'Göç ve Kurultay', desc: 'Otlak tükenince obanı kağnılara yükle, pusulardan geçir. Beyi yenince boylar otağında toplanır; her ant bir nimet ve bir yük getirir.' },
+      { title: 'Düello', desc: 'Başka oyuncuların Gökbörü’süyle kapış, Nam kazan, Bakır Ligi’nden Gök Ligi’ne yüksel.' },
+      { title: 'Haftanın Destanı', desc: 'Her hafta herkese aynı harita, aynı akınlar, eşit güç. Haftalık sıralamada yerini al.' },
+      { title: 'Her gün bir neden', desc: 'Etkinlik Takvimi, günlük hediye ve Bey’in Buyrukları. Düşsen de her sefer seni güçlendirir.' },
+    ],
+    facts: [
+      ['Diller', 'Türkçe, İngilizce, Almanca, İspanyolca, Rusça'],
+      ['Fiyat', 'Ücretsiz; reklam ve uygulama içi satın alma içerir'],
+      ['Yapım', 'Cemre Acar · Unity 6, C#, Supabase'],
+    ],
+    ctaTitle: 'Oban seni bekliyor',
     legalLabel: 'Yasal ve destek',
   },
   en: {
-    back: '← Projects',
+    back: 'Projects',
     name: 'Kurultay: Steppe War',
-    platforms: 'Free on the App Store and Google Play · iPhone, iPad and Android',
-    body: 'The Black Banner is burning the steppe. The clans are scattered, the great tents alone. As Gökbörü, chief of a small camp, build your camp, hold back the night raids, unite the clans and be named Khan at the Kurultay. On the Raid Road, ride an endless trail. In Turkish, English, Spanish and Russian.',
-    loop: 'Game loop',
-    pillars: ['Build by day', 'Defend by night', 'Migrate', 'The Kurultay', 'The saga', 'Raid Road'],
-    videos: 'Follow',
-    trailerLabel: 'Trailer',
-    trailer: '6ddK4Uxq6OY',
-    shotsLabel: 'Screens',
+    slogan: 'Build, defend, conquer',
+    body: 'A tower defense and strategy war game on the steppe. Build your camp, survive the night raids, lead your army across the border to conquer villages and walled cities, and storm castles with your clan.',
+    platforms: 'Free · iPhone, iPad and Android',
+    follow: 'Follow',
+    trailerTitle: 'Trailer',
+    trailer: 'OjH5alG_sm0',
+    shotsTitle: 'What awaits you on the steppe?',
     shots: [
-      { title: 'Night defense', desc: 'Raiders come from every side; lead Gökbörü yourself with sabre, bow or spear, and meet them with War Cry and Blade Storm.' },
-      { title: 'Build by day', desc: 'Raise towers, fences and buildings around the Great Tent; the raid comes at night.' },
-      { title: 'Chief nights', desc: 'Every fifth night one of the Black Banner’s chiefs rides in: Redlance, the Iron Tarkhan, the Crimson Khatun.' },
-      { title: 'Gökbörü', desc: 'Forge his gear and the Grey Steed’s tack, level up his skills and choose his look.' },
-      { title: 'Raid Road', desc: 'No camp, just you and your horse: raiders burst from the forest and the steppe burns behind you; stop and the fire catches you.' },
-      { title: 'Migration', desc: 'When the pasture runs dry, pack the camp onto ox carts; ambushes wait on the road, so guard the caravan and keep the herd together.' },
-      { title: 'The Kurultay', desc: 'The clans of the chiefs gather at your tent; every oath brings a blessing and a burden.' },
-      { title: 'The saga', desc: 'Conquer regions on the Steppe Map; unite the steppe and become Khan.' },
+      { title: 'Build and defend your camp', desc: 'By day, raise towers, walls and barracks around your Great Tent. At night raiders come from every side, and you lead Gökbörü in the middle of the battle.' },
+      { title: 'Conquer castles', desc: 'Take walled cities with rams, ladders, catapults and siege towers. Conquered places send tribute to your camp.' },
+      { title: 'Grow your Outpost', desc: 'Build a base on the border, gather soldiers and march out with your company. Your buildings grow through ten levels.' },
+      { title: 'Gear up Gökbörü', desc: 'Strengthen your sword, bow, spear, armour and horse, and grow a little stronger with every campaign.' },
+      { title: 'Fight with your clan', desc: 'Join a clan or found your own. Raid the enemy fortress together on weekdays, and defend your wall at the weekend.' },
+      { title: 'Bring down warlords', desc: 'Every fifth night a warlord rides in: Redlance, the Iron Tarkhan, the Crimson Khatun. Read the wind-up and take your place.' },
+      { title: 'Raid caves and cities', desc: 'Every place on the map has its own buildings, its own defence and a small event of its own.' },
+      { title: 'Ride your horse', desc: 'On the Raid Road, ride an endless trail with the wildfire at your back. Reach the month’s top 10 and become a Road Lord.' },
     ],
-    featuresLabel: 'Features',
-    features: [
-      { title: 'Defend with a hero', desc: 'Lead Gökbörü yourself: charge into battle with skills like Blade Storm, Lasso, Wolf Howl and Kut Shield.' },
-      { title: 'Migrate', desc: 'The pasture runs dry, the seasons turn. Pack your camp onto ox carts and guard the caravan from ambushes; rich pastures, riverbanks, foothills or a market town await.' },
-      { title: 'The Kurultay', desc: 'Defeat a chief and the clans gather at your tent; join one. Your friendship with the clans grows from campaign to campaign.' },
-      { title: 'The saga', desc: 'Each campaign is one year: survive 20 nights and be named Khan. Even when you fall you grow the Kam Tree with Kut, make Gökbörü stronger and rise from Warrior to Hero, from Chief to Khan.' },
-      { title: 'Raid Road', desc: 'The further you ride the endless road north, the higher your score. Pick a blessing at the Kam Stone, reach the month’s top 10 and become a Road Lord.' },
-      { title: 'Ordeal tiers', desc: 'Choose your own challenge, and conquer regions on the Steppe Map.' },
-      { title: 'Raid of the Week', desc: 'Every week: the same map, the same raids and equal power for everyone. Sign in and climb the weekly leaderboard.' },
-    ],
-    newsLabel: 'Latest update · 0.2.23',
-    newsTitle: 'A rebuilt first campaign for new players',
+    newsKicker: 'Latest update · 0.2.30',
+    newsTitle: 'The steppe is renewed: Conquest begins!',
     news: [
-      { title: 'The Kam’s Path guide', desc: 'The first campaign was rewritten: the Kam walks you through step by step, a finger points to the goal if you get stuck, and Roam takes you on a first discovery.' },
-      { title: 'Buildings that scale with the hero', desc: 'Houses, soldier tents, the Great Tent, fences and gates now stand at the right size next to Gökbörü; the camp feels fuller.' },
-      { title: 'Better-protected first nights', desc: 'The Great Tent is better protected on nights 1-5; after the Raider Chief falls, the Kam tells you what to do.' },
-      { title: 'Warnings and praise', desc: 'You get a warning if you call a raid unprepared, and praise when your tower fires its first arrow.' },
-      { title: 'Clan War and the Clan store', desc: 'Besiege an enemy fortress with your clan on weekdays, defend your wall at the weekend. The Clan store has the Coin Purse, Coin Chest, Clan Drum and Clan Banner.' },
-      { title: 'Fewer ads', desc: 'Interstitial ads now appear every other night, and the Ad-free Camp costs less.' },
+      { title: 'Conquest', desc: 'Build your Outpost on the border. Start with villages and caves, move on to towns, then lay siege to walled cities.' },
+      { title: 'Fortress Siege', desc: 'Your work in other modes now adds strength to your clan’s siege too.' },
+      { title: 'The Lost Clan’s Trail', desc: 'Follow the wolf and find seven tents in the mist. All events live in the Calendar.' },
+      { title: 'A branching Kam Tree', desc: 'Choose your own from 18 new paths.' },
+      { title: 'Masterwork', desc: 'Forge new forms for your sword, bow, spear and saddle.' },
+      { title: 'Duel Chest', desc: 'Win three duels and open the chest.' },
     ],
-    stackLabel: 'Stack',
+    moreTitle: 'And more',
+    features: [
+      { title: 'Migration and the Kurultay', desc: 'When the pasture runs dry, load your camp onto carts and get past the ambushes. Defeat a warlord and the clans gather in your tent: every oath brings a blessing and a burden.' },
+      { title: 'Duels', desc: 'Face other players’ heroes, win Renown and climb from the Copper League to the Sky League.' },
+      { title: 'Weekly Saga', desc: 'Every week: the same map, the same raids and equal power for everyone. Climb the leaderboard.' },
+      { title: 'Something every day', desc: 'The Event Calendar, daily gifts and the Bey’s Orders. Even when you fall, every campaign makes you stronger.' },
+    ],
+    facts: [
+      ['Languages', 'English, Turkish, German, Spanish, Russian'],
+      ['Price', 'Free; contains ads and in-app purchases'],
+      ['Made by', 'Cemre Acar · Unity 6, C#, Supabase'],
+    ],
+    ctaTitle: 'Your camp is waiting',
     legalLabel: 'Legal and support',
   },
 }
-
-const stack = ['Unity 6', 'C#', 'URP', 'Supabase', 'Android', 'iOS']
 
 const documents = [
   { href: '/kurultay/gizlilik', label: 'Gizlilik Politikası', lang: 'TR', icon: <Shield size={18} /> },
@@ -127,156 +130,193 @@ const documents = [
   { href: '/kurultay/delete-account', label: 'Account Deletion', lang: 'EN', icon: <UserX size={18} /> },
 ]
 
+/** Oyundaki kızıl şeridin elmas işlemesi. */
+function Serit() {
+  return (
+    <div aria-hidden="true" className="h-[14px] border-y border-[#d9a441]/70 bg-[#7a1a16]">
+      <svg width="100%" height="12" className="block">
+        <defs>
+          <pattern id="kurultay-elmas" width="22" height="12" patternUnits="userSpaceOnUse">
+            <path d="M5 6l4-3.5L13 6l-4 3.5z" fill="#f4dfae" />
+            <circle cx="19" cy="6" r="1.3" fill="#e0a948" />
+          </pattern>
+        </defs>
+        <rect width="100%" height="12" fill="url(#kurultay-elmas)" />
+      </svg>
+    </div>
+  )
+}
+
 export default function KurultayView({ lang }: { lang: Lang }) {
   const { brand } = legal
   const c = COPY[lang]
-  const pillars = c.pillars.map((name, i) => ({ name, icon: PILLAR_ICONS[i] }))
-  const features = c.features.map((f, i) => ({ ...f, icon: FEATURE_ICONS[i] }))
-  const shots = c.shots.map((x, i) => ({ ...x, src: `/kurultay/screens/${lang}/0${i + 1}.jpg` }))
-  const status = storeStatus('kurultay', lang)
+  const baslik = lang === 'en' ? baslikEn.className : baslikTr.className
+  const h2 = `${baslik} text-balance text-center text-3xl text-[#f2cd7a] md:text-[2.75rem] md:leading-tight`
 
   return (
-    <main lang={lang}>
-      {/* GİRİŞ: logo koyu zemine çizilmiş, sahne her temada koyu */}
-      <section className="bg-[#0d0b09] text-white">
-        <div className="mx-auto max-w-6xl px-5 pb-20 pt-14 md:px-8 md:pt-20">
-          <Link href={href(lang, '/projects')} className="font-mono text-xs uppercase tracking-[0.08em] text-white/50 hover:text-white">
-            {c.back}
-          </Link>
-          <div className="mt-10 grid items-center gap-12 md:grid-cols-12">
-            <div className="md:col-span-7">
-              <h1 className="sr-only">{c.name}</h1>
+    // Oyunun kendi rengi: koyu deri, altın kenar, kızıl şerit; sitenin açık ya da koyu temasından bağımsız
+    <main lang={lang} className="bg-[#170b0a] text-[#f6ead2]">
+      {/* KAPAK */}
+      <section className="relative isolate overflow-hidden">
+        <picture>
+          <source media="(max-width: 767px)" srcSet="/kurultay/sahne/kapak-dik.jpg" width={1080} height={1350} />
+          <img
+            src="/kurultay/sahne/kapak.jpg"
+            alt=""
+            width={2560}
+            height={1200}
+            fetchPriority="high"
+            className="block aspect-[10/9] h-auto w-full object-cover object-[50%_40%] md:absolute md:inset-0 md:-z-10 md:h-full md:aspect-auto md:object-[70%_60%]"
+          />
+        </picture>
+        <div className="absolute inset-x-0 top-0 -z-10 hidden h-full bg-gradient-to-r from-[#170b0a] via-[#170b0a]/75 via-35% to-transparent to-65% md:block" />
+        <div className="absolute inset-x-0 bottom-0 -z-10 hidden h-1/4 bg-gradient-to-t from-[#170b0a] to-transparent md:block" />
+        <div className="relative mx-auto -mt-24 max-w-6xl bg-gradient-to-b from-transparent via-[#170b0a] via-[6rem] to-[#170b0a] px-5 pb-14 text-center md:mt-0 md:flex md:min-h-[680px] md:flex-col md:justify-center md:bg-none md:px-8 md:py-16 md:text-left">
+          <div className="mx-auto w-full max-w-[460px] md:mx-0">
+            <h1 className="sr-only">{c.name}</h1>
+            <Image
+              src={lang === 'en' ? '/kurultay/logo-en.png' : '/kurultay/logo.png'}
+              alt={c.name}
+              width={1200}
+              height={lang === 'en' ? 626 : 638}
+              priority
+              className="mx-auto h-auto w-[82%] drop-shadow-[0_6px_18px_rgba(0,0,0,0.6)] md:w-full"
+            />
+            <p className={`${baslik} mt-5 text-center text-3xl text-[#fff3d6] drop-shadow-[0_2px_6px_rgba(0,0,0,0.8)] md:text-4xl`}>{c.slogan}</p>
+            <p className="mt-5 text-lg leading-relaxed text-[#f6ead2]/90">{c.body}</p>
+            <div className="mt-7 flex justify-center md:justify-start [&>div]:justify-center">
+              <StoreBadges app="kurultay" lang={lang} />
+            </div>
+            <p className="mt-4 text-sm text-[#f6ead2]/75">{c.platforms}</p>
+          </div>
+        </div>
+        <Link
+          href={href(lang, '/projects')}
+          className="absolute left-5 top-5 rounded-md bg-black/45 px-3 py-1.5 text-sm text-white/90 hover:bg-black/65 hover:text-white md:left-8"
+        >
+          ← {c.back}
+        </Link>
+      </section>
+      <Serit />
+
+      {/* FRAGMAN: YouTube (çerezsiz gömme), TR ve EN ayrı video */}
+      <section className="mx-auto max-w-5xl px-5 py-16 md:px-8 md:py-20">
+        <h2 className={h2}>{c.trailerTitle}</h2>
+        <div className="mt-8 aspect-video w-full overflow-hidden rounded-xl border-2 border-[#c08a35] bg-black shadow-2xl shadow-black/60">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${c.trailer}?rel=0`}
+            title={`${c.name} — ${c.trailerTitle}`}
+            loading="lazy"
+            allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowFullScreen
+            referrerPolicy="strict-origin-when-cross-origin"
+            className="h-full w-full"
+          />
+        </div>
+      </section>
+
+      {/* SAHNELER */}
+      <section className="mx-auto max-w-6xl px-5 pb-20 md:px-8">
+        <h2 className={h2}>{c.shotsTitle}</h2>
+        <div className="mt-10 grid gap-6 md:grid-cols-2 md:gap-8">
+          {c.shots.map((shot, i) => (
+            <figure key={shot.title} className="flex flex-col overflow-hidden rounded-xl border-2 border-[#c08a35] bg-[#2a100e] shadow-xl shadow-black/50">
               <Image
-                src={lang === 'en' ? '/kurultay/logo-en.png' : '/kurultay/logo.png'}
-                alt={c.name}
-                width={1900}
-                height={965}
-                priority
-                className="h-auto w-full max-w-[520px]"
+                src={`/kurultay/screens/${lang}/0${i + 1}.jpg`}
+                alt={`Kurultay — ${shot.title}`}
+                width={1600}
+                height={723}
+                className="h-auto w-full"
               />
-              <p className="mt-8 inline-flex items-center gap-2 font-mono text-xs text-white/60">
-                <span className={`h-1.5 w-1.5 rounded-full ${status.live ? 'bg-live' : 'bg-[#e0a948]'}`} aria-hidden="true" />
-                {status.label} · {c.platforms}
-              </p>
-              <p className="mt-6 max-w-2xl text-lg leading-relaxed text-white/75">{c.body}</p>
-              <div className="mt-8">
-                <StoreBadges app="kurultay" lang={lang} />
+              <Serit />
+              <figcaption className="flex-1 bg-gradient-to-b from-[#5a1512] to-[#2a100e] px-5 pb-6 pt-4 md:px-6">
+                <span className={`${baslik} block text-2xl text-[#fff3d6]`}>{shot.title}</span>
+                <span className="mt-2 block leading-relaxed text-[#f6ead2]/85">{shot.desc}</span>
+              </figcaption>
+            </figure>
+          ))}
+        </div>
+      </section>
+
+      {/* SON GÜNCELLEME: parşömen */}
+      <Serit />
+      <section className="bg-[#ecd9b0] text-[#3a2415]">
+        <div className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
+          <p className="text-center text-sm font-medium text-[#8a2a1c]">{c.newsKicker}</p>
+          <h2 className={`${baslik} mt-2 text-balance text-center text-3xl text-[#5a1512] md:text-[2.75rem] md:leading-tight`}>{c.newsTitle}</h2>
+          <ul className="mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+            {c.news.map((n, i) => (
+              <li key={n.title} className="flex gap-4">
+                <span className="grid h-11 w-11 shrink-0 place-items-center rounded-full border-2 border-[#c08a35] bg-[#5a1512] text-[#f2cd7a]">{NEWS_ICONS[i]}</span>
+                <span>
+                  <h3 className={`${baslik} text-xl text-[#5a1512]`}>{n.title}</h3>
+                  <p className="mt-1 leading-relaxed">{n.desc}</p>
+                </span>
+              </li>
+            ))}
+          </ul>
+        </div>
+      </section>
+      <Serit />
+
+      {/* DAHASI */}
+      <section className="mx-auto max-w-6xl px-5 py-16 md:px-8 md:py-20">
+        <h2 className={h2}>{c.moreTitle}</h2>
+        <div className="mt-10 grid gap-x-12 gap-y-9 md:grid-cols-2">
+          {c.features.map((f, i) => (
+            <div key={f.title} className="flex gap-4">
+              <span className="mt-1 text-[#e0a948]">{FEATURE_ICONS[i]}</span>
+              <div>
+                <h3 className={`${baslik} text-2xl text-[#fff3d6]`}>{f.title}</h3>
+                <p className="mt-1.5 leading-relaxed text-[#f6ead2]/85">{f.desc}</p>
               </div>
             </div>
-            <aside className="md:col-span-4 md:col-start-9">
-              <p className="mb-4 font-mono text-xs uppercase tracking-[0.08em] text-white/50">{c.loop}</p>
-              <ol className="divide-y divide-white/10 border-y border-white/10">
-                {pillars.map((p, i) => (
-                  <li key={p.name} className="flex items-center gap-3 py-3">
-                    <span className="w-5 font-mono text-xs text-white/40">{String(i + 1).padStart(2, '0')}</span>
-                    <span className="text-[#e0a948]">{p.icon}</span>
-                    {p.name}
-                  </li>
-                ))}
-              </ol>
-              <p className="mb-3 mt-8 font-mono text-xs uppercase tracking-[0.08em] text-white/50">{c.videos}</p>
-              <ul className="flex flex-wrap gap-x-5 gap-y-2">
-                {SOCIAL.map(s => (
-                  <li key={s.label}>
-                    <a
-                      href={s.href}
-                      target="_blank"
-                      rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 text-sm text-white/70 transition hover:text-white"
-                    >
-                      {s.icon} {s.label}
-                    </a>
-                  </li>
-                ))}
-              </ul>
-            </aside>
-          </div>
-
-          {/* FRAGMAN: YouTube (çerezsiz gömme), TR/EN ayrı video */}
-          <p className="mb-8 mt-20 font-mono text-xs uppercase tracking-[0.08em] text-white/50">{c.trailerLabel}</p>
-          <div className="aspect-video w-full overflow-hidden rounded-lg border border-white/10 bg-black">
-            <iframe
-              src={`https://www.youtube-nocookie.com/embed/${c.trailer}?rel=0`}
-              title={`${c.name} — ${c.trailerLabel}`}
-              loading="lazy"
-              allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; web-share"
-              allowFullScreen
-              referrerPolicy="strict-origin-when-cross-origin"
-              className="h-full w-full"
-            />
-          </div>
-
-          <p className="mb-8 mt-20 font-mono text-xs uppercase tracking-[0.08em] text-white/50">{c.shotsLabel}</p>
-          <div className="grid gap-x-6 gap-y-10 sm:grid-cols-2">
-            {shots.map(shot => (
-              <figure key={shot.src}>
-                <Image
-                  src={shot.src}
-                  alt={`Kurultay — ${shot.title}`}
-                  width={1600}
-                  height={900}
-                  className="h-auto w-full rounded-lg border border-white/10"
-                />
-                <figcaption className="mt-3">
-                  <span className="block text-sm font-medium text-white">{shot.title}</span>
-                  <span className="mt-0.5 block text-xs leading-relaxed text-white/60">{shot.desc}</span>
-                </figcaption>
-              </figure>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      {/* SON GÜNCELLEME */}
-      <section className="mx-auto max-w-6xl px-5 pt-20 md:px-8">
-        <SectionHeading label={c.newsLabel} />
-        <h2 className="mb-8 text-2xl font-medium text-ink">{c.newsTitle}</h2>
-        <div className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {c.news.map(n => (
-            <div key={n.title} className="flex flex-col gap-3 bg-paper p-6">
-              <h3 className="font-medium text-ink">{n.title}</h3>
-              <p className="text-sm leading-relaxed text-muted">{n.desc}</p>
-            </div>
           ))}
         </div>
-      </section>
-
-      {/* ÖZELLİKLER */}
-      <section className="mx-auto max-w-6xl px-5 py-20 md:px-8">
-        <SectionHeading label={c.featuresLabel} />
-        <div className="grid gap-px border border-line bg-line sm:grid-cols-2 lg:grid-cols-3">
-          {features.map(feature => (
-            <div key={feature.title} className="flex flex-col gap-3 bg-paper p-6">
-              <span className="text-faint">{feature.icon}</span>
-              <h3 className="font-medium text-ink">{feature.title}</h3>
-              <p className="text-sm leading-relaxed text-muted">{feature.desc}</p>
+        <dl className="mt-14 grid gap-6 border-t border-[#c08a35]/50 pt-8 md:grid-cols-3">
+          {c.facts.map(([k, v]) => (
+            <div key={k}>
+              <dt className="text-sm text-[#e0a948]">{k}</dt>
+              <dd className="mt-1 text-[#f6ead2]/90">{v}</dd>
             </div>
           ))}
-        </div>
+        </dl>
+      </section>
 
-        <div className="mt-12 grid gap-4 md:grid-cols-12">
-          <p className="eyebrow md:col-span-3">{c.stackLabel}</p>
-          <p className="font-mono text-sm text-ink md:col-span-9">{stack.join(' · ')}</p>
+      {/* ÇAĞRI */}
+      <section className="border-y border-[#c08a35]/60 bg-gradient-to-b from-[#5a1512] to-[#3a0f0d] px-5 py-14 text-center">
+        <h2 className={h2}>{c.ctaTitle}</h2>
+        <div className="mt-7 flex justify-center [&>div]:justify-center">
+          <StoreBadges app="kurultay" lang={lang} />
         </div>
+        <ul aria-label={c.follow} className="mt-8 flex flex-wrap justify-center gap-x-6 gap-y-3">
+          {SOCIAL.map(s => (
+            <li key={s.label}>
+              <a href={s.href} target="_blank" rel="noopener noreferrer" className="inline-flex items-center gap-1.5 text-[#f6ead2]/85 hover:text-white">
+                {s.icon} {s.label}
+              </a>
+            </li>
+          ))}
+        </ul>
       </section>
 
       {/* YASAL */}
-      <section className="mx-auto max-w-6xl px-5 pb-12 md:px-8">
-        <SectionHeading label={c.legalLabel} />
-        <ul className="grid gap-x-10 border-b border-line sm:grid-cols-2 lg:grid-cols-3">
+      <section className="mx-auto max-w-6xl px-5 py-14 md:px-8">
+        <h2 className={`${baslik} text-2xl text-[#f2cd7a]`}>{c.legalLabel}</h2>
+        <ul className="mt-5 grid gap-x-10 border-b border-[#f6ead2]/15 sm:grid-cols-2 lg:grid-cols-3">
           {documents.map(doc => (
-            <li key={doc.href} className="border-t border-line">
-              <Link href={doc.href} className="group flex items-center gap-3 py-4 text-ink">
-                <span className="text-faint">{doc.icon}</span>
-                <span className="flex-1 group-hover:text-accent">{doc.label}</span>
-                <span className="font-mono text-xs text-faint">{doc.lang}</span>
+            <li key={doc.href} className="border-t border-[#f6ead2]/15">
+              <Link href={doc.href} className="group flex items-center gap-3 py-4">
+                <span className="text-[#e0a948]">{doc.icon}</span>
+                <span className="flex-1 group-hover:text-[#f2cd7a]">{doc.label}</span>
+                <span className="text-xs text-[#f6ead2]/60">{doc.lang}</span>
               </Link>
             </li>
           ))}
         </ul>
-        <div className="mt-10 flex flex-col gap-2 text-sm text-muted">
+        <div className="mt-8 flex flex-col gap-2 text-sm text-[#f6ead2]/70">
           <span>{brand.copyright}</span>
-          <a href={`mailto:${brand.supportEmail}`} className="inline-flex w-fit items-center gap-2 text-ink hover:text-accent">
+          <a href={`mailto:${brand.supportEmail}`} className="inline-flex w-fit items-center gap-2 text-[#f6ead2] hover:text-[#f2cd7a]">
             <Mail size={16} /> {brand.supportEmail}
           </a>
         </div>
