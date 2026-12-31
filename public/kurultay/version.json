@@ -5,8 +5,8 @@
     "minVersionCode": 45
   },
   "ios": {
-    "versionCode": 41,
-    "version": "0.2.29"
+    "versionCode": 43,
+    "version": "0.2.30"
   },
   "roadEvent": {
     "id": "2026-11",
